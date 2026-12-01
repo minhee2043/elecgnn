@@ -9,7 +9,7 @@ description = "Graph neural networks for liquid-electrolyte property prediction 
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Minhee Park" }]
+authors = [{ name = "YOUR NAME" }]
 dependencies = [
     "numpy>=1.24",
     "pandas>=2.0",

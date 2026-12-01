@@ -1,0 +1,14 @@
+# Software environment for elecgnn (versions used in the paper; see SI Table S30).
+#   conda env create -f environment.yml && conda activate elecgnn
+# PyTorch wheels from PyPI include CUDA; on a CPU-only machine everything still runs, more slowly.
+name: elecgnn
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - rdkit>=2023.9
+  - pip:
+      - torch==2.4.1
+      - torch-geometric==2.5.3
+      - -e .[dev,figures,baselines]

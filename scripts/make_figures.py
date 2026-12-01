@@ -19,6 +19,9 @@ import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from scipy.stats import spearmanr  # noqa: E402
 
+# OEDB Raman release read for the spectra panels (set with --oedb-raman)
+OEDB_RAMAN = "oedb-experimental-v2026-11-03.csv"
+
 # Journal style (RSC Digital Discovery): Arial 7 pt, thin lines, full frame with inward ticks on all four
 # sides, single-column width 8.3 cm (3.3 in), double-column 17.1 cm (6.7 in).
 STYLE = {
@@ -603,7 +606,7 @@ def fig_screening(results: Path, out: Path, top: float = 0.10, ax=None) -> None:
     pd.DataFrame(rows).to_csv(out / "fig_screening_data.csv", index=False)
     ax.set(xlabel="Candidates selected (% of compositions)", ylabel="Recall of true top-10% conductors",
            xlim=(0, 50), ylim=(0, 1.02))  # fmt: skip
-    ax.legend(loc="lower right", bbox_to_anchor=(1.0, 1.02), borderaxespad=0, ncol=3, handlelength=1.4,
+    ax.legend(loc="lower right", bbox_to_anchor=(1.0, 1.02), borderaxespad=0, ncol=2, handlelength=1.4,
               handletextpad=0.3, columnspacing=0.7)  # fmt: skip
     if own:
         save(fig, out, "fig_screening")
@@ -882,7 +885,7 @@ def fig_raman_example(data: Path, out: Path, ax=None, anion: str = "FSI", solven
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
     from elecgnn.raman import COMPONENTS, _gauss, fit_components, load_spectra, subtract_solvent
 
-    meta, nu, S = load_spectra(data / "oedb-experimental-v2026-05-11.csv")
+    meta, nu, S = load_spectra(data / OEDB_RAMAN)
     lo, hi, comps = COMPONENTS[anion]
     pure = S[meta.index[(meta.solvent == solvent) & (meta.molality == 0)][0]]
     sel = meta[(meta.anion == anion) & (meta.solvent == solvent) & (meta.molality > 0)]
@@ -991,7 +994,7 @@ def fig_si_raman_fits(data: Path, out: Path) -> None:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
     from elecgnn.raman import COMPONENTS, _gauss, fit_components, load_spectra, subtract_solvent
 
-    meta, nu, S = load_spectra(data / "oedb-experimental-v2026-05-11.csv")
+    meta, nu, S = load_spectra(data / OEDB_RAMAN)
     pure = {r.solvent: S[i] for i, r in meta.iterrows() if r.molality == 0}
     picks = {"FSI": "DMC", "TFSI": "DMC", "PF6": "DMC", "BF4": "AN", "ClO4": "AN", "TfO": "AN"}
     fig, axes = plt.subplots(2, 3, figsize=(6.7, 4.4))
@@ -1116,28 +1119,34 @@ def figure4_benchmarking(results: Path, data: Path, out: Path) -> None:
 
 
 def figure5_reliability(results: Path, data: Path, out: Path) -> None:
-    """Fig. 5  Interpretation, screening value and when to trust a prediction."""
-    fig = plt.figure(figsize=(6.7, 5.2))
-    gs = fig.add_gridspec(2, 2, wspace=0.34, hspace=0.36, top=0.92)
-    a, b, c, d = (fig.add_subplot(gs[i // 2, i % 2]) for i in range(4))
-    fig_attention(results, out, ax=a)
-    fig_screening(results, out, ax=b)
-    fig_uncertainty(results, data, out, axes=np.array([c, d]))
-    _letters([a, b, c, d])
-    save(fig, out, "Figure5_interpretation_and_reliability")
+    """Paper Fig. 6  Screening value and when to trust a prediction (one row of three panels)."""
+    fig = plt.figure(figsize=(6.7, 2.55))
+    gs = fig.add_gridspec(1, 3, left=0.08, right=0.99, top=0.80, bottom=0.17, wspace=0.42)
+    a, b, c = (fig.add_subplot(gs[0, i]) for i in range(3))
+    fig_screening(results, out, ax=a)
+    fig_uncertainty(results, data, out, axes=np.array([b, c]))
+    _letters([a, b, c])
+    save(fig, out, "Figure5_screening_and_reliability")
 
 
 def figure6_embeddings(results: Path, data: Path, out: Path) -> None:
-    """Fig. 6  Learned embeddings against a random-weight control."""
+    """SI figure  Learned embeddings against a random-weight control (moved from the main text)."""
     fig = plt.figure(figsize=(6.7, 5.0))
     axes, side = _tsne_layout(fig)
     fig_tsne_control(results, out, axes=axes, side=side)
     _letters(axes.flatten())
-    save(fig, out, "Figure6_embeddings")
+    save(fig, out, "fig_si_embeddings")
+
+
+def si_attention(results: Path, data: Path, out: Path) -> None:
+    """SI figure  Attention received by atom environments (moved from the main text)."""
+    fig, ax = plt.subplots(figsize=(3.3, 2.6))
+    fig_attention(results, out, ax=ax)
+    save(fig, out, "fig_si_attention")
 
 
 COMPOSITES = [figure1_data, figure2_extrapolation, figure3_information, figure4_benchmarking,
-              figure5_reliability, figure6_embeddings, figure7_raman]  # fmt: skip
+              figure5_reliability, figure6_embeddings, si_attention, figure7_raman]  # fmt: skip
 
 
 def main() -> None:
@@ -1148,7 +1157,9 @@ def main() -> None:
     ap.add_argument("--schematic", type=Path, help="PNG of the Figure 1a schematic exported from PowerPoint")
     ap.add_argument("--font-dir", type=Path, default=None,
                     help="directory containing arial.ttf (else a similar sans-serif)")  # fmt: skip
+    ap.add_argument("--oedb-raman", default=OEDB_RAMAN, help="OEDB Raman file in --data")
     a = ap.parse_args()
+    globals()["OEDB_RAMAN"] = a.oedb_raman
     setup_style(a.font_dir)
     a.out.mkdir(parents=True, exist_ok=True)
     panels = [

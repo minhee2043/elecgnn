@@ -17,8 +17,9 @@ FEAT_DIR=${FEAT_DIR:-$DATA_DIR/oedb_features}
 SETS=(transport structure physics all eta sigma)
 
 if [[ "$STEP" == "predictor" ]]; then
+  # --lce-test adds the 13 external CE electrolytes, needed by the external-test runs
   elecgnn oedb-features --unified "$DATA_DIR/unified_md.csv" --lce "$DATA_DIR/Ref_LCEdata.xlsx" \
-    --n-models 5 --out "$FEAT_DIR"
+    --lce-test "$DATA_DIR/LCE_test13.csv" --n-models 5 --out "$FEAT_DIR"
   # Zero-shot check: does the OEDB predictor alone rank the in-house systems (363 K)?
   python - "$DATA_DIR" "$FEAT_DIR" <<'PY'
 import sys

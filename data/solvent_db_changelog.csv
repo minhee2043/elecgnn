@@ -1,0 +1,1861 @@
+name,column,old,new,reason
+LiTFSI2FEMC,SMILES,COC(=O)OCCF,COC(=O)OCC(F)(F)F,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,HOMO,-8.35,-8.76,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,LUMO,-0.02,-0.16,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,VIP,10.59,11.26,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,VEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,AIP,10.18,10.72,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,AEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Red,6.67,7.08,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Ox,-0.2,-0.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Solv_Ener,-2.12,-2.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Reorg_Ener,0.41,0.53,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Mol_Vol,142.55,152.49,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Dipole,1.87,2.65,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,MP,-78.66,-44.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,BP,92.88,90.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,FP,28,38,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Solv_Ion_Con,3.0,1.5,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Viscosity,1.36,1.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Dielec,7.3,9.6,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2FEMC,Refrac,1.378,1.329,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,SMILES,COC(=O)OCCF,COC(=O)OCC(F)(F)F,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,HOMO,-8.35,-8.76,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,LUMO,-0.02,-0.16,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,VIP,10.59,11.26,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,VEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,AIP,10.18,10.72,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,AEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Red,6.67,7.08,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Ox,-0.2,-0.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Solv_Ener,-2.12,-2.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Reorg_Ener,0.41,0.53,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Mol_Vol,142.55,152.49,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Dipole,1.87,2.65,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,MP,-78.66,-44.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,BP,92.88,90.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,FP,28,38,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Solv_Ion_Con,3.0,1.5,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Viscosity,1.36,1.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Dielec,7.3,9.6,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI2FEMC,Refrac,1.378,1.329,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,SMILES,COC(=O)OCCF,COC(=O)OCC(F)(F)F,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,HOMO,-8.35,-8.76,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,LUMO,-0.02,-0.16,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,VIP,10.59,11.26,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,VEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,AIP,10.18,10.72,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,AEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Red,6.67,7.08,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Ox,-0.2,-0.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Solv_Ener,-2.12,-2.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Reorg_Ener,0.41,0.53,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Mol_Vol,142.55,152.49,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Dipole,1.87,2.65,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,MP,-78.66,-44.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,BP,92.88,90.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,FP,28,38,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Solv_Ion_Con,3.0,1.5,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Viscosity,1.36,1.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Dielec,7.3,9.6,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF62FEMC,Refrac,1.378,1.329,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,SMILES,COC(=O)OCCF,COC(=O)OCC(F)(F)F,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,HOMO,-8.35,-8.76,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,LUMO,-0.02,-0.16,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,VIP,10.59,11.26,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,VEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,AIP,10.18,10.72,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,AEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Red,6.67,7.08,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Ox,-0.2,-0.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Solv_Ener,-2.12,-2.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Reorg_Ener,0.41,0.53,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Mol_Vol,142.55,152.49,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Dipole,1.87,2.65,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,MP,-78.66,-44.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,BP,92.88,90.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,FP,28,38,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Solv_Ion_Con,3.0,1.5,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Viscosity,1.36,1.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Dielec,7.3,9.6,FEMC row had 2-fluoroethyl methyl carbonate data
+LiFSI5FEMC,Refrac,1.378,1.329,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,SMILES,COC(=O)OCCF,COC(=O)OCC(F)(F)F,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,HOMO,-8.35,-8.76,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,LUMO,-0.02,-0.16,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,VIP,10.59,11.26,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,VEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,AIP,10.18,10.72,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,AEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Red,6.67,7.08,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Ox,-0.2,-0.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Solv_Ener,-2.12,-2.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Reorg_Ener,0.41,0.53,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Mol_Vol,142.55,152.49,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Dipole,1.87,2.65,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,MP,-78.66,-44.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,BP,92.88,90.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,FP,28,38,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Solv_Ion_Con,3.0,1.5,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Viscosity,1.36,1.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Dielec,7.3,9.6,FEMC row had 2-fluoroethyl methyl carbonate data
+LiPF65FEMC,Refrac,1.378,1.329,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,SMILES,COC(=O)OCCF,COC(=O)OCC(F)(F)F,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,HOMO,-8.35,-8.76,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,LUMO,-0.02,-0.16,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,VIP,10.59,11.26,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,VEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,AIP,10.18,10.72,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,AEA,-0.93,-0.87,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Red,6.67,7.08,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Ox,-0.2,-0.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Solv_Ener,-2.12,-2.24,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Reorg_Ener,0.41,0.53,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Mol_Vol,142.55,152.49,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Dipole,1.87,2.65,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,MP,-78.66,-44.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,BP,92.88,90.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,FP,28,38,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Solv_Ion_Con,3.0,1.5,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Viscosity,1.36,1.0,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Dielec,7.3,9.6,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI5FEMC,Refrac,1.378,1.329,FEMC row had 2-fluoroethyl methyl carbonate data
+LiTFSI2EDFEC,FP,"31,4",31.4,SI Table S3: 31.40
+LiTFSI2FGBL,FP,7.16,71.6,SI Table S3: 71.60
+LiFSI3FGBL,FP,7.16,71.6,SI Table S3: 71.60
+LiFSI2FGBL,FP,7.16,71.6,SI Table S3: 71.60
+LiPF63FGBL,FP,7.16,71.6,SI Table S3: 71.60
+LiPF62FGBL,FP,7.16,71.6,SI Table S3: 71.60
+LiFSI5FGBL,FP,7.16,71.6,SI Table S3: 71.60
+LiPF65FGBL,FP,7.16,71.6,SI Table S3: 71.60
+LiTFSI5FGBL,FP,7.16,71.6,SI Table S3: 71.60
+LiFSI3DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiPF63DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiTFSI3DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiTFSI2DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiFSI2DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiPF62DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiFSI5DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiPF65DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiTFSI5DMSO,Solv_Ion_Con,,13.9,SI Table S3 value missing in CSV
+LiFSI3GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+LiPF63GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+LiTFSI3GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+LiTFSI2GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+LiFSI2GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+LiPF62GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+LiFSI5GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+LiPF65GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+LiTFSI5GBL,Solv_Ion_Con,,14.3,SI Table S3 value missing in CSV
+ALL,Red/Ox,Red=oxidation,Ox=oxidation,labels were swapped vs SI Table S1
+LiFSI5BTFE,Refrac,,1.3,same solvent
+LiPF65BTFE,Refrac,,1.3,same solvent
+LiTFSI5BTFE,Refrac,,1.3,same solvent
+LiFSI5VC,Refrac,,1.42,same solvent
+LiPF65VC,Refrac,,1.42,same solvent
+LiTFSI5VC,Refrac,,1.42,same solvent
+LiFSI5FEC,Refrac,,1.4,same solvent
+LiPF65FEC,Refrac,,1.4,same solvent
+LiTFSI5FEC,Refrac,,1.4,same solvent
+LiPF65THF,Refrac,,1.4,same solvent
+LiTFSI5THF,Refrac,,1.4,same solvent
+LiFSI5EC,Refrac,,1.42,same solvent
+LiPF65EC,Refrac,,1.42,same solvent
+LiTFSI5EC,Refrac,,1.42,same solvent
+LiFSI5PC,Refrac,,1.42,same solvent
+LiPF65PC,Refrac,,1.42,same solvent
+LiTFSI5PC,Refrac,,1.42,same solvent
+LiFSI5EMC,Refrac,,1.37,same solvent
+LiPF65EMC,Refrac,,1.37,same solvent
+LiTFSI5EMC,Refrac,,1.37,same solvent
+LiFSI5Diethyl ether,Refrac,,1.353,same solvent
+LiPF65Diethyl ether,Refrac,,1.353,same solvent
+LiTFSI5Diethyl ether,Refrac,,1.353,same solvent
+LiFSI5Diethoxyethane,Refrac,,1.39,same solvent
+LiPF65Diethoxyethane,Refrac,,1.39,same solvent
+LiTFSI5Diethoxyethane,Refrac,,1.39,same solvent
+LiFSI5DMC,Refrac,,1.368,same solvent
+LiPF65DMC,Refrac,,1.368,same solvent
+LiTFSI5DMC,Refrac,,1.368,same solvent
+LiFSI5DME,Refrac,,1.379,same solvent
+LiPF65DME,Refrac,,1.379,same solvent
+LiTFSI5DME,Refrac,,1.379,same solvent
+LiFSI5DMSO,Refrac,,1.479,same solvent
+LiPF65DMSO,Refrac,,1.479,same solvent
+LiTFSI5DMSO,Refrac,,1.479,same solvent
+LiFSI5TTE,Refrac,,1.29,same solvent
+LiPF65TTE,Refrac,,1.29,same solvent
+LiTFSI5TTE,Refrac,,1.29,same solvent
+LiFSI5MTHF,Refrac,,1.406,same solvent
+LiPF65MTHF,Refrac,,1.406,same solvent
+LiTFSI5MTHF,Refrac,,1.406,same solvent
+LiFSI5DOL,Refrac,,1.401,same solvent
+LiPF65DOL,Refrac,,1.401,same solvent
+LiTFSI5DOL,Refrac,,1.401,same solvent
+LiFSI5EA,Refrac,,1.37,same solvent
+LiPF65EA,Refrac,,1.37,same solvent
+LiTFSI5EA,Refrac,,1.37,same solvent
+LiFSI5DEC,Refrac,,1.384,same solvent
+LiPF65DEC,Refrac,,1.384,same solvent
+LiTFSI5DEC,Refrac,,1.384,same solvent
+LiFSI5GBL,Refrac,,1.436,same solvent
+LiPF65GBL,Refrac,,1.436,same solvent
+LiTFSI5GBL,Refrac,,1.436,same solvent
+LiFSI5SL,Refrac,,1.484,same solvent
+LiPF65SL,Refrac,,1.484,same solvent
+LiTFSI5SL,Refrac,,1.484,same solvent
+LiTFSI5BTFE,Ani_HOMO,,-9.6956,same SMILES + Ani_SMILES
+LiTFSI5BTFE,Ani_LUMO,,2.6608,same SMILES + Ani_SMILES
+LiTFSI5BTFE,Salt_HOMO,,-11.3455,same SMILES + Ani_SMILES
+LiTFSI5BTFE,Salt_LUMO,,0.2958,same SMILES + Ani_SMILES
+LiTFSI5BTFE,Ani_BE,,-0.082903095,same SMILES + Ani_SMILES
+LiTFSI5BTFE,Sol_BE,,-0.033348666,same SMILES + Ani_SMILES
+LiTFSI5BTFE,Diff_BE,,-0.049554429,same SMILES + Ani_SMILES
+LiPF65BTFE,Ani_HOMO,,-11.7416,same SMILES + Ani_SMILES
+LiPF65BTFE,Ani_LUMO,,2.8422,same SMILES + Ani_SMILES
+LiPF65BTFE,Salt_HOMO,,-13.561,same SMILES + Ani_SMILES
+LiPF65BTFE,Salt_LUMO,,0.223,same SMILES + Ani_SMILES
+LiPF65BTFE,Ani_BE,,-0.066639534,same SMILES + Ani_SMILES
+LiPF65BTFE,Sol_BE,,-0.033348666,same SMILES + Ani_SMILES
+LiPF65BTFE,Diff_BE,,-0.033290868,same SMILES + Ani_SMILES
+LiFSI5BTFE,Ani_HOMO,,-9.9021,same SMILES + Ani_SMILES
+LiFSI5BTFE,Ani_LUMO,,2.4023,same SMILES + Ani_SMILES
+LiFSI5BTFE,Salt_HOMO,,-11.4491,same SMILES + Ani_SMILES
+LiFSI5BTFE,Salt_LUMO,,0.2317,same SMILES + Ani_SMILES
+LiFSI5BTFE,Ani_BE,,-0.067853426,same SMILES + Ani_SMILES
+LiFSI5BTFE,Sol_BE,,-0.033348666,same SMILES + Ani_SMILES
+LiFSI5BTFE,Diff_BE,,-0.03450476,same SMILES + Ani_SMILES
+LiTFSI5VC,Ani_HOMO,,-10.5807,same SMILES + Ani_SMILES
+LiTFSI5VC,Ani_LUMO,,1.9668,same SMILES + Ani_SMILES
+LiTFSI5VC,Salt_HOMO,,-11.3931,same SMILES + Ani_SMILES
+LiTFSI5VC,Salt_LUMO,,0.4179,same SMILES + Ani_SMILES
+LiTFSI5VC,Ani_BE,,-0.045130704,same SMILES + Ani_SMILES
+LiTFSI5VC,Sol_BE,,-0.027498533,same SMILES + Ani_SMILES
+LiTFSI5VC,Diff_BE,,-0.017632172,same SMILES + Ani_SMILES
+LiPF65VC,Ani_HOMO,,-12.8062,same SMILES + Ani_SMILES
+LiPF65VC,Ani_LUMO,,1.9521,same SMILES + Ani_SMILES
+LiPF65VC,Salt_HOMO,,-13.6371,same SMILES + Ani_SMILES
+LiPF65VC,Salt_LUMO,,0.3438,same SMILES + Ani_SMILES
+LiPF65VC,Ani_BE,,-0.02715002,same SMILES + Ani_SMILES
+LiPF65VC,Sol_BE,,-0.027498533,same SMILES + Ani_SMILES
+LiPF65VC,Diff_BE,,0.000348513,same SMILES + Ani_SMILES
+LiFSI5VC,Ani_HOMO,,-10.8158,same SMILES + Ani_SMILES
+LiFSI5VC,Ani_LUMO,,1.6016,same SMILES + Ani_SMILES
+LiFSI5VC,Salt_HOMO,,-11.4629,same SMILES + Ani_SMILES
+LiFSI5VC,Salt_LUMO,,0.3705,same SMILES + Ani_SMILES
+LiFSI5VC,Ani_BE,,-0.031565294,same SMILES + Ani_SMILES
+LiFSI5VC,Sol_BE,,-0.027498533,same SMILES + Ani_SMILES
+LiFSI5VC,Diff_BE,,-0.004066762,same SMILES + Ani_SMILES
+LiTFSI5FEC,Ani_HOMO,,-10.561,same SMILES + Ani_SMILES
+LiTFSI5FEC,Ani_LUMO,,1.9829,same SMILES + Ani_SMILES
+LiTFSI5FEC,Salt_HOMO,,-11.397,same SMILES + Ani_SMILES
+LiTFSI5FEC,Salt_LUMO,,0.4153,same SMILES + Ani_SMILES
+LiTFSI5FEC,Ani_BE,,-0.045958315,same SMILES + Ani_SMILES
+LiTFSI5FEC,Sol_BE,,-0.026795819,same SMILES + Ani_SMILES
+LiTFSI5FEC,Diff_BE,,-0.019162496,same SMILES + Ani_SMILES
+LiPF65FEC,Ani_HOMO,,-12.7828,same SMILES + Ani_SMILES
+LiPF65FEC,Ani_LUMO,,1.9718,same SMILES + Ani_SMILES
+LiPF65FEC,Salt_HOMO,,-13.6352,same SMILES + Ani_SMILES
+LiPF65FEC,Salt_LUMO,,0.3413,same SMILES + Ani_SMILES
+LiPF65FEC,Ani_BE,,-0.028009812,same SMILES + Ani_SMILES
+LiPF65FEC,Sol_BE,,-0.026795819,same SMILES + Ani_SMILES
+LiPF65FEC,Diff_BE,,-0.001213993,same SMILES + Ani_SMILES
+LiFSI5FEC,Ani_HOMO,,-10.7957,same SMILES + Ani_SMILES
+LiFSI5FEC,Ani_LUMO,,1.6193,same SMILES + Ani_SMILES
+LiFSI5FEC,Salt_HOMO,,-11.4626,same SMILES + Ani_SMILES
+LiFSI5FEC,Salt_LUMO,,0.3677,same SMILES + Ani_SMILES
+LiFSI5FEC,Ani_BE,,-0.032354468,same SMILES + Ani_SMILES
+LiFSI5FEC,Sol_BE,,-0.026795819,same SMILES + Ani_SMILES
+LiFSI5FEC,Diff_BE,,-0.005558649,same SMILES + Ani_SMILES
+LiTFSI5THF,Ani_HOMO,,-10.0656,same SMILES + Ani_SMILES
+LiTFSI5THF,Ani_LUMO,,2.3786,same SMILES + Ani_SMILES
+LiTFSI5THF,Salt_HOMO,,-11.3672,same SMILES + Ani_SMILES
+LiTFSI5THF,Salt_LUMO,,0.3471,same SMILES + Ani_SMILES
+LiTFSI5THF,Ani_BE,,-0.067002345,same SMILES + Ani_SMILES
+LiTFSI5THF,Sol_BE,,-0.037246271,same SMILES + Ani_SMILES
+LiTFSI5THF,Diff_BE,,-0.029756074,same SMILES + Ani_SMILES
+LiPF65THF,Ani_HOMO,,-12.1886,same SMILES + Ani_SMILES
+LiPF65THF,Ani_LUMO,,2.4693,same SMILES + Ani_SMILES
+LiPF65THF,Salt_HOMO,,-13.5902,same SMILES + Ani_SMILES
+LiPF65THF,Salt_LUMO,,0.2744,same SMILES + Ani_SMILES
+LiPF65THF,Ani_BE,,-0.049964926,same SMILES + Ani_SMILES
+LiPF65THF,Sol_BE,,-0.037246271,same SMILES + Ani_SMILES
+LiPF65THF,Diff_BE,,-0.012718655,same SMILES + Ani_SMILES
+LiTFSI5EC,Ani_HOMO,,-10.5672,same SMILES + Ani_SMILES
+LiTFSI5EC,Ani_LUMO,,1.9778,same SMILES + Ani_SMILES
+LiTFSI5EC,Salt_HOMO,,-11.3971,same SMILES + Ani_SMILES
+LiTFSI5EC,Salt_LUMO,,0.4162,same SMILES + Ani_SMILES
+LiTFSI5EC,Ani_BE,,-0.045698323,same SMILES + Ani_SMILES
+LiTFSI5EC,Sol_BE,,-0.029042854,same SMILES + Ani_SMILES
+LiTFSI5EC,Diff_BE,,-0.016655468,same SMILES + Ani_SMILES
+LiPF65EC,Ani_HOMO,,-12.7902,same SMILES + Ani_SMILES
+LiPF65EC,Ani_LUMO,,1.9656,same SMILES + Ani_SMILES
+LiPF65EC,Salt_HOMO,,-13.6358,same SMILES + Ani_SMILES
+LiPF65EC,Salt_LUMO,,0.3421,same SMILES + Ani_SMILES
+LiPF65EC,Ani_BE,,-0.027738707,same SMILES + Ani_SMILES
+LiPF65EC,Sol_BE,,-0.029042854,same SMILES + Ani_SMILES
+LiPF65EC,Diff_BE,,0.001304147,same SMILES + Ani_SMILES
+LiFSI5EC,Ani_HOMO,,-10.8021,same SMILES + Ani_SMILES
+LiFSI5EC,Ani_LUMO,,1.6137,same SMILES + Ani_SMILES
+LiFSI5EC,Salt_HOMO,,-11.4627,same SMILES + Ani_SMILES
+LiFSI5EC,Salt_LUMO,,0.3686,same SMILES + Ani_SMILES
+LiFSI5EC,Ani_BE,,-0.032105618,same SMILES + Ani_SMILES
+LiFSI5EC,Sol_BE,,-0.029042854,same SMILES + Ani_SMILES
+LiFSI5EC,Diff_BE,,-0.003062763,same SMILES + Ani_SMILES
+LiTFSI5PC,Ani_HOMO,,-10.5502,same SMILES + Ani_SMILES
+LiTFSI5PC,Ani_LUMO,,1.9917,same SMILES + Ani_SMILES
+LiTFSI5PC,Salt_HOMO,,-11.4087,same SMILES + Ani_SMILES
+LiTFSI5PC,Salt_LUMO,,0.4141,same SMILES + Ani_SMILES
+LiTFSI5PC,Ani_BE,,-0.046415949,same SMILES + Ani_SMILES
+LiTFSI5PC,Sol_BE,,-0.029935076,same SMILES + Ani_SMILES
+LiTFSI5PC,Diff_BE,,-0.016480874,same SMILES + Ani_SMILES
+LiPF65PC,Ani_HOMO,,-12.7699,same SMILES + Ani_SMILES
+LiPF65PC,Ani_LUMO,,1.9826,same SMILES + Ani_SMILES
+LiPF65PC,Salt_HOMO,,-13.6342,same SMILES + Ani_SMILES
+LiPF65PC,Salt_LUMO,,0.3399,same SMILES + Ani_SMILES
+LiPF65PC,Ani_BE,,-0.028483382,same SMILES + Ani_SMILES
+LiPF65PC,Sol_BE,,-0.029935076,same SMILES + Ani_SMILES
+LiPF65PC,Diff_BE,,0.001451693,same SMILES + Ani_SMILES
+LiFSI5PC,Ani_HOMO,,-10.7843,same SMILES + Ani_SMILES
+LiFSI5PC,Ani_LUMO,,1.629,same SMILES + Ani_SMILES
+LiFSI5PC,Salt_HOMO,,-11.4618,same SMILES + Ani_SMILES
+LiFSI5PC,Salt_LUMO,,0.3661,same SMILES + Ani_SMILES
+LiFSI5PC,Ani_BE,,-0.032788797,same SMILES + Ani_SMILES
+LiFSI5PC,Sol_BE,,-0.029935076,same SMILES + Ani_SMILES
+LiFSI5PC,Diff_BE,,-0.002853721,same SMILES + Ani_SMILES
+LiTFSI5EMC,Ani_HOMO,,-9.2264,same SMILES + Ani_SMILES
+LiTFSI5EMC,Ani_LUMO,,3.0063,same SMILES + Ani_SMILES
+LiTFSI5EMC,Salt_HOMO,,-11.3311,same SMILES + Ani_SMILES
+LiTFSI5EMC,Salt_LUMO,,0.2304,same SMILES + Ani_SMILES
+LiTFSI5EMC,Ani_BE,,-0.103282194,same SMILES + Ani_SMILES
+LiTFSI5EMC,Sol_BE,,-0.038882978,same SMILES + Ani_SMILES
+LiTFSI5EMC,Diff_BE,,-0.064399216,same SMILES + Ani_SMILES
+LiPF65EMC,Ani_HOMO,,-11.1716,same SMILES + Ani_SMILES
+LiPF65EMC,Ani_LUMO,,3.3161,same SMILES + Ani_SMILES
+LiPF65EMC,Salt_HOMO,,-13.5276,same SMILES + Ani_SMILES
+LiPF65EMC,Salt_LUMO,,0.1549,same SMILES + Ani_SMILES
+LiPF65EMC,Ani_BE,,-0.088085618,same SMILES + Ani_SMILES
+LiPF65EMC,Sol_BE,,-0.038882978,same SMILES + Ani_SMILES
+LiPF65EMC,Diff_BE,,-0.04920264,same SMILES + Ani_SMILES
+LiFSI5EMC,Ani_HOMO,,-9.413,same SMILES + Ani_SMILES
+LiFSI5EMC,Ani_LUMO,,2.828,same SMILES + Ani_SMILES
+LiFSI5EMC,Salt_HOMO,,-11.4409,same SMILES + Ani_SMILES
+LiFSI5EMC,Salt_LUMO,,0.1496,same SMILES + Ani_SMILES
+LiFSI5EMC,Ani_BE,,-0.08757808,same SMILES + Ani_SMILES
+LiFSI5EMC,Sol_BE,,-0.038882978,same SMILES + Ani_SMILES
+LiFSI5EMC,Diff_BE,,-0.048695102,same SMILES + Ani_SMILES
+LiTFSI5Diethyl ether,Ani_HOMO,,-9.6785,same SMILES + Ani_SMILES
+LiTFSI5Diethyl ether,Ani_LUMO,,2.6711,same SMILES + Ani_SMILES
+LiTFSI5Diethyl ether,Salt_HOMO,,-11.345,same SMILES + Ani_SMILES
+LiTFSI5Diethyl ether,Salt_LUMO,,0.2938,same SMILES + Ani_SMILES
+LiTFSI5Diethyl ether,Ani_BE,,-0.083535548,same SMILES + Ani_SMILES
+LiTFSI5Diethyl ether,Sol_BE,,-0.039267777,same SMILES + Ani_SMILES
+LiTFSI5Diethyl ether,Diff_BE,,-0.044267771,same SMILES + Ani_SMILES
+LiPF65Diethyl ether,Ani_HOMO,,-11.7237,same SMILES + Ani_SMILES
+LiPF65Diethyl ether,Ani_LUMO,,2.8571,same SMILES + Ani_SMILES
+LiPF65Diethyl ether,Salt_HOMO,,-13.5599,same SMILES + Ani_SMILES
+LiPF65Diethyl ether,Salt_LUMO,,0.221,same SMILES + Ani_SMILES
+LiPF65Diethyl ether,Ani_BE,,-0.067307004,same SMILES + Ani_SMILES
+LiPF65Diethyl ether,Sol_BE,,-0.039267777,same SMILES + Ani_SMILES
+LiPF65Diethyl ether,Diff_BE,,-0.028039228,same SMILES + Ani_SMILES
+LiFSI5Diethyl ether,Ani_HOMO,,-9.8868,same SMILES + Ani_SMILES
+LiFSI5Diethyl ether,Ani_LUMO,,2.4156,same SMILES + Ani_SMILES
+LiFSI5Diethyl ether,Salt_HOMO,,-11.4489,same SMILES + Ani_SMILES
+LiFSI5Diethyl ether,Salt_LUMO,,0.2292,same SMILES + Ani_SMILES
+LiFSI5Diethyl ether,Ani_BE,,-0.068467263,same SMILES + Ani_SMILES
+LiFSI5Diethyl ether,Sol_BE,,-0.039267777,same SMILES + Ani_SMILES
+LiFSI5Diethyl ether,Diff_BE,,-0.029199486,same SMILES + Ani_SMILES
+LiTFSI5Diethoxyethane,Ani_HOMO,,-9.8207,same SMILES + Ani_SMILES
+LiTFSI5Diethoxyethane,Ani_LUMO,,2.5665,same SMILES + Ani_SMILES
+LiTFSI5Diethoxyethane,Salt_HOMO,,-11.3535,same SMILES + Ani_SMILES
+LiTFSI5Diethoxyethane,Salt_LUMO,,0.3131,same SMILES + Ani_SMILES
+LiTFSI5Diethoxyethane,Ani_BE,,-0.077520383,same SMILES + Ani_SMILES
+LiTFSI5Diethoxyethane,Sol_BE,,-0.038039058,same SMILES + Ani_SMILES
+LiTFSI5Diethoxyethane,Diff_BE,,-0.039481324,same SMILES + Ani_SMILES
+LiPF65Diethoxyethane,Ani_HOMO,,-11.8929,same SMILES + Ani_SMILES
+LiPF65Diethoxyethane,Ani_LUMO,,2.7161,same SMILES + Ani_SMILES
+LiPF65Diethoxyethane,Salt_HOMO,,-13.5703,same SMILES + Ani_SMILES
+LiPF65Diethoxyethane,Salt_LUMO,,0.2407,same SMILES + Ani_SMILES
+LiPF65Diethoxyethane,Ani_BE,,-0.060980362,same SMILES + Ani_SMILES
+LiPF65Diethoxyethane,Sol_BE,,-0.038039058,same SMILES + Ani_SMILES
+LiPF65Diethoxyethane,Diff_BE,,-0.022941304,same SMILES + Ani_SMILES
+LiFSI5Diethoxyethane,Ani_HOMO,,-10.0319,same SMILES + Ani_SMILES
+LiFSI5Diethoxyethane,Ani_LUMO,,2.2889,same SMILES + Ani_SMILES
+LiFSI5Diethoxyethane,Salt_HOMO,,-11.4511,same SMILES + Ani_SMILES
+LiFSI5Diethoxyethane,Salt_LUMO,,0.2526,same SMILES + Ani_SMILES
+LiFSI5Diethoxyethane,Ani_BE,,-0.062649293,same SMILES + Ani_SMILES
+LiFSI5Diethoxyethane,Sol_BE,,-0.038039058,same SMILES + Ani_SMILES
+LiFSI5Diethoxyethane,Diff_BE,,-0.024610235,same SMILES + Ani_SMILES
+LiTFSI5DMC,Ani_HOMO,,-9.2722,same SMILES + Ani_SMILES
+LiTFSI5DMC,Ani_LUMO,,2.973,same SMILES + Ani_SMILES
+LiTFSI5DMC,Salt_HOMO,,-11.3322,same SMILES + Ani_SMILES
+LiTFSI5DMC,Salt_LUMO,,0.2369,same SMILES + Ani_SMILES
+LiTFSI5DMC,Ani_BE,,-0.101285831,same SMILES + Ani_SMILES
+LiTFSI5DMC,Sol_BE,,-0.036980712,same SMILES + Ani_SMILES
+LiTFSI5DMC,Diff_BE,,-0.064305119,same SMILES + Ani_SMILES
+LiPF65DMC,Ani_HOMO,,-11.2273,same SMILES + Ani_SMILES
+LiPF65DMC,Ani_LUMO,,3.2699,same SMILES + Ani_SMILES
+LiPF65DMC,Salt_HOMO,,-13.5316,same SMILES + Ani_SMILES
+LiPF65DMC,Salt_LUMO,,0.162,same SMILES + Ani_SMILES
+LiPF65DMC,Ani_BE,,-0.085981942,same SMILES + Ani_SMILES
+LiPF65DMC,Sol_BE,,-0.036980712,same SMILES + Ani_SMILES
+LiPF65DMC,Diff_BE,,-0.04900123,same SMILES + Ani_SMILES
+LiFSI5DMC,Ani_HOMO,,-9.4608,same SMILES + Ani_SMILES
+LiFSI5DMC,Ani_LUMO,,2.7865,same SMILES + Ani_SMILES
+LiFSI5DMC,Salt_HOMO,,-11.4423,same SMILES + Ani_SMILES
+LiFSI5DMC,Salt_LUMO,,0.1579,same SMILES + Ani_SMILES
+LiFSI5DMC,Ani_BE,,-0.085642071,same SMILES + Ani_SMILES
+LiFSI5DMC,Sol_BE,,-0.036980712,same SMILES + Ani_SMILES
+LiFSI5DMC,Diff_BE,,-0.048661359,same SMILES + Ani_SMILES
+LiTFSI5FEMC,Ani_HOMO,,-10.1923,same SMILES + Ani_SMILES
+LiTFSI5FEMC,Ani_LUMO,,2.281,same SMILES + Ani_SMILES
+LiTFSI5FEMC,Salt_HOMO,,-11.374,same SMILES + Ani_SMILES
+LiTFSI5FEMC,Salt_LUMO,,0.3643,same SMILES + Ani_SMILES
+LiTFSI5FEMC,Ani_BE,,-0.061672065,same SMILES + Ani_SMILES
+LiTFSI5FEMC,Sol_BE,,-0.029982774,same SMILES + Ani_SMILES
+LiTFSI5FEMC,Diff_BE,,-0.03168929,same SMILES + Ani_SMILES
+LiPF65FEMC,Ani_HOMO,,-12.3389,same SMILES + Ani_SMILES
+LiPF65FEMC,Ani_LUMO,,2.3436,same SMILES + Ani_SMILES
+LiPF65FEMC,Salt_HOMO,,-13.6011,same SMILES + Ani_SMILES
+LiPF65FEMC,Salt_LUMO,,0.2915,same SMILES + Ani_SMILES
+LiPF65FEMC,Ani_BE,,-0.044388095,same SMILES + Ani_SMILES
+LiPF65FEMC,Sol_BE,,-0.029982774,same SMILES + Ani_SMILES
+LiPF65FEMC,Diff_BE,,-0.014405321,same SMILES + Ani_SMILES
+LiFSI5FEMC,Ani_HOMO,,-10.4147,same SMILES + Ani_SMILES
+LiFSI5FEMC,Ani_LUMO,,1.9539,same SMILES + Ani_SMILES
+LiFSI5FEMC,Salt_HOMO,,-11.4562,same SMILES + Ani_SMILES
+LiFSI5FEMC,Salt_LUMO,,0.3119,same SMILES + Ani_SMILES
+LiFSI5FEMC,Ani_BE,,-0.047394942,same SMILES + Ani_SMILES
+LiFSI5FEMC,Sol_BE,,-0.029982774,same SMILES + Ani_SMILES
+LiFSI5FEMC,Diff_BE,,-0.017412168,same SMILES + Ani_SMILES
+LiTFSI5DME,Ani_HOMO,,-10.0505,same SMILES + Ani_SMILES
+LiTFSI5DME,Ani_LUMO,,2.3903,same SMILES + Ani_SMILES
+LiTFSI5DME,Salt_HOMO,,-11.3564,same SMILES + Ani_SMILES
+LiTFSI5DME,Salt_LUMO,,0.3448,same SMILES + Ani_SMILES
+LiTFSI5DME,Ani_BE,,-0.067632797,same SMILES + Ani_SMILES
+LiTFSI5DME,Sol_BE,,-0.03124573,same SMILES + Ani_SMILES
+LiTFSI5DME,Diff_BE,,-0.036387067,same SMILES + Ani_SMILES
+LiPF65DME,Ani_HOMO,,-12.1704,same SMILES + Ani_SMILES
+LiPF65DME,Ani_LUMO,,2.4845,same SMILES + Ani_SMILES
+LiPF65DME,Salt_HOMO,,-13.5889,same SMILES + Ani_SMILES
+LiPF65DME,Salt_LUMO,,0.2723,same SMILES + Ani_SMILES
+LiPF65DME,Ani_BE,,-0.050641853,same SMILES + Ani_SMILES
+LiPF65DME,Sol_BE,,-0.03124573,same SMILES + Ani_SMILES
+LiPF65DME,Diff_BE,,-0.019396122,same SMILES + Ani_SMILES
+LiFSI5DME,Ani_HOMO,,-10.2701,same SMILES + Ani_SMILES
+LiFSI5DME,Ani_LUMO,,2.0806,same SMILES + Ani_SMILES
+LiFSI5DME,Salt_HOMO,,-11.4544,same SMILES + Ani_SMILES
+LiFSI5DME,Salt_LUMO,,0.2898,same SMILES + Ani_SMILES
+LiFSI5DME,Ani_BE,,-0.053143577,same SMILES + Ani_SMILES
+LiFSI5DME,Sol_BE,,-0.03124573,same SMILES + Ani_SMILES
+LiFSI5DME,Diff_BE,,-0.021897846,same SMILES + Ani_SMILES
+LiTFSI5DMSO,Ani_HOMO,,-10.5277,same SMILES + Ani_SMILES
+LiTFSI5DMSO,Ani_LUMO,,2.0113,same SMILES + Ani_SMILES
+LiTFSI5DMSO,Salt_HOMO,,-11.394,same SMILES + Ani_SMILES
+LiTFSI5DMSO,Salt_LUMO,,0.4106,same SMILES + Ani_SMILES
+LiTFSI5DMSO,Ani_BE,,-0.047421384,same SMILES + Ani_SMILES
+LiTFSI5DMSO,Sol_BE,,-0.040079758,same SMILES + Ani_SMILES
+LiTFSI5DMSO,Diff_BE,,-0.007341626,same SMILES + Ani_SMILES
+LiPF65DMSO,Ani_HOMO,,-12.7414,same SMILES + Ani_SMILES
+LiPF65DMSO,Ani_LUMO,,2.0065,same SMILES + Ani_SMILES
+LiPF65DMSO,Salt_HOMO,,-13.6319,same SMILES + Ani_SMILES
+LiPF65DMSO,Salt_LUMO,,0.3368,same SMILES + Ani_SMILES
+LiPF65DMSO,Ani_BE,,-0.029531216,same SMILES + Ani_SMILES
+LiPF65DMSO,Sol_BE,,-0.040079758,same SMILES + Ani_SMILES
+LiPF65DMSO,Diff_BE,,0.0105485420820059,same SMILES + Ani_SMILES
+LiFSI5DMSO,Ani_HOMO,,-10.7602,same SMILES + Ani_SMILES
+LiFSI5DMSO,Ani_LUMO,,1.6505,same SMILES + Ani_SMILES
+LiFSI5DMSO,Salt_HOMO,,-11.4614,same SMILES + Ani_SMILES
+LiFSI5DMSO,Salt_LUMO,,0.326,same SMILES + Ani_SMILES
+LiFSI5DMSO,Ani_BE,,-0.033750189,same SMILES + Ani_SMILES
+LiFSI5DMSO,Sol_BE,,-0.040079758,same SMILES + Ani_SMILES
+LiFSI5DMSO,Diff_BE,,0.006329569,same SMILES + Ani_SMILES
+LiTFSI5TTE,Ani_HOMO,,-9.9605,same SMILES + Ani_SMILES
+LiTFSI5TTE,Ani_LUMO,,2.4599,same SMILES + Ani_SMILES
+LiTFSI5TTE,Salt_HOMO,,-11.3501,same SMILES + Ani_SMILES
+LiTFSI5TTE,Salt_LUMO,,0.3323,same SMILES + Ani_SMILES
+LiTFSI5TTE,Ani_BE,,-0.071492199,same SMILES + Ani_SMILES
+LiTFSI5TTE,Sol_BE,,-0.02630408,same SMILES + Ani_SMILES
+LiTFSI5TTE,Diff_BE,,-0.045188119,same SMILES + Ani_SMILES
+LiPF65TTE,Ani_HOMO,,-12.0617,same SMILES + Ani_SMILES
+LiPF65TTE,Ani_LUMO,,2.5753,same SMILES + Ani_SMILES
+LiPF65TTE,Salt_HOMO,,-13.5814,same SMILES + Ani_SMILES
+LiPF65TTE,Salt_LUMO,,0.2593,same SMILES + Ani_SMILES
+LiPF65TTE,Ani_BE,,-0.05468586,same SMILES + Ani_SMILES
+LiPF65TTE,Sol_BE,,-0.02630408,same SMILES + Ani_SMILES
+LiPF65TTE,Diff_BE,,-0.028381781,same SMILES + Ani_SMILES
+LiFSI5TTE,Ani_HOMO,,-10.1768,same SMILES + Ani_SMILES
+LiFSI5TTE,Ani_LUMO,,2.1623,same SMILES + Ani_SMILES
+LiFSI5TTE,Salt_HOMO,,-11.4532,same SMILES + Ani_SMILES
+LiFSI5TTE,Salt_LUMO,,0.2754,same SMILES + Ani_SMILES
+LiFSI5TTE,Ani_BE,,-0.056861571,same SMILES + Ani_SMILES
+LiFSI5TTE,Sol_BE,,-0.02630408,same SMILES + Ani_SMILES
+LiFSI5TTE,Diff_BE,,-0.030557491,same SMILES + Ani_SMILES
+LiTFSI5MTHF,Ani_HOMO,,-10.0321,same SMILES + Ani_SMILES
+LiTFSI5MTHF,Ani_LUMO,,2.4046,same SMILES + Ani_SMILES
+LiTFSI5MTHF,Salt_HOMO,,-11.357,same SMILES + Ani_SMILES
+LiTFSI5MTHF,Salt_LUMO,,0.3422,same SMILES + Ani_SMILES
+LiTFSI5MTHF,Ani_BE,,-0.068431334,same SMILES + Ani_SMILES
+LiTFSI5MTHF,Sol_BE,,-0.037975611,same SMILES + Ani_SMILES
+LiTFSI5MTHF,Diff_BE,,-0.030455723,same SMILES + Ani_SMILES
+LiPF65MTHF,Ani_HOMO,,-12.1482,same SMILES + Ani_SMILES
+LiPF65MTHF,Ani_LUMO,,2.5031,same SMILES + Ani_SMILES
+LiPF65MTHF,Salt_HOMO,,-13.5874,same SMILES + Ani_SMILES
+LiPF65MTHF,Salt_LUMO,,0.2697,same SMILES + Ani_SMILES
+LiPF65MTHF,Ani_BE,,-0.051468629,same SMILES + Ani_SMILES
+LiPF65MTHF,Sol_BE,,-0.037975611,same SMILES + Ani_SMILES
+LiPF65MTHF,Diff_BE,,-0.013493018,same SMILES + Ani_SMILES
+LiFSI5MTHF,Ani_HOMO,,-10.251,same SMILES + Ani_SMILES
+LiFSI5MTHF,Ani_LUMO,,2.0973,same SMILES + Ani_SMILES
+LiFSI5MTHF,Salt_HOMO,,-11.4547,same SMILES + Ani_SMILES
+LiFSI5MTHF,Salt_LUMO,,0.2869,same SMILES + Ani_SMILES
+LiFSI5MTHF,Ani_BE,,-0.053904081,same SMILES + Ani_SMILES
+LiFSI5MTHF,Sol_BE,,-0.037975611,same SMILES + Ani_SMILES
+LiFSI5MTHF,Diff_BE,,-0.015928469,same SMILES + Ani_SMILES
+LiTFSI5DOL,Ani_HOMO,,-10.0427,same SMILES + Ani_SMILES
+LiTFSI5DOL,Ani_LUMO,,2.3964,same SMILES + Ani_SMILES
+LiTFSI5DOL,Salt_HOMO,,-11.3561,same SMILES + Ani_SMILES
+LiTFSI5DOL,Salt_LUMO,,0.3437,same SMILES + Ani_SMILES
+LiTFSI5DOL,Ani_BE,,-0.067970043,same SMILES + Ani_SMILES
+LiTFSI5DOL,Sol_BE,,-0.032821766,same SMILES + Ani_SMILES
+LiTFSI5DOL,Diff_BE,,-0.035148276,same SMILES + Ani_SMILES
+LiPF65DOL,Ani_HOMO,,-12.1609,same SMILES + Ani_SMILES
+LiPF65DOL,Ani_LUMO,,2.4924,same SMILES + Ani_SMILES
+LiPF65DOL,Salt_HOMO,,-13.5883,same SMILES + Ani_SMILES
+LiPF65DOL,Salt_LUMO,,0.2712,same SMILES + Ani_SMILES
+LiPF65DOL,Ani_BE,,-0.050994702,same SMILES + Ani_SMILES
+LiPF65DOL,Sol_BE,,-0.032821766,same SMILES + Ani_SMILES
+LiPF65DOL,Diff_BE,,-0.018172936,same SMILES + Ani_SMILES
+LiFSI5DOL,Ani_HOMO,,-10.2622,same SMILES + Ani_SMILES
+LiFSI5DOL,Ani_LUMO,,2.0878,same SMILES + Ani_SMILES
+LiFSI5DOL,Salt_HOMO,,-11.4543,same SMILES + Ani_SMILES
+LiFSI5DOL,Salt_LUMO,,0.2886,same SMILES + Ani_SMILES
+LiFSI5DOL,Ani_BE,,-0.053469045,same SMILES + Ani_SMILES
+LiFSI5DOL,Sol_BE,,-0.032821766,same SMILES + Ani_SMILES
+LiFSI5DOL,Diff_BE,,-0.020647279,same SMILES + Ani_SMILES
+LiTFSI5EA,Ani_HOMO,,-9.9411,same SMILES + Ani_SMILES
+LiTFSI5EA,Ani_LUMO,,2.4748,same SMILES + Ani_SMILES
+LiTFSI5EA,Salt_HOMO,,-11.3528,same SMILES + Ani_SMILES
+LiTFSI5EA,Salt_LUMO,,0.3297,same SMILES + Ani_SMILES
+LiTFSI5EA,Ani_BE,,-0.072330857,same SMILES + Ani_SMILES
+LiTFSI5EA,Sol_BE,,-0.021899469,same SMILES + Ani_SMILES
+LiTFSI5EA,Diff_BE,,-0.050431388,same SMILES + Ani_SMILES
+LiPF65EA,Ani_HOMO,,-12.0383,same SMILES + Ani_SMILES
+LiPF65EA,Ani_LUMO,,2.5948,same SMILES + Ani_SMILES
+LiPF65EA,Salt_HOMO,,-13.5798,same SMILES + Ani_SMILES
+LiPF65EA,Salt_LUMO,,0.2566,same SMILES + Ani_SMILES
+LiPF65EA,Ani_BE,,-0.055557412,same SMILES + Ani_SMILES
+LiPF65EA,Sol_BE,,-0.021899469,same SMILES + Ani_SMILES
+LiPF65EA,Diff_BE,,-0.033657943,same SMILES + Ani_SMILES
+LiFSI5EA,Ani_HOMO,,-10.1567,same SMILES + Ani_SMILES
+LiFSI5EA,Ani_LUMO,,2.1798,same SMILES + Ani_SMILES
+LiFSI5EA,Salt_HOMO,,-11.4529,same SMILES + Ani_SMILES
+LiFSI5EA,Salt_LUMO,,0.2722,same SMILES + Ani_SMILES
+LiFSI5EA,Ani_BE,,-0.057662721,same SMILES + Ani_SMILES
+LiFSI5EA,Sol_BE,,-0.021899469,same SMILES + Ani_SMILES
+LiFSI5EA,Diff_BE,,-0.035763252,same SMILES + Ani_SMILES
+LiTFSI5DEC,Ani_HOMO,,-9.2699,same SMILES + Ani_SMILES
+LiTFSI5DEC,Ani_LUMO,,2.9724,same SMILES + Ani_SMILES
+LiTFSI5DEC,Salt_HOMO,,-11.3322,same SMILES + Ani_SMILES
+LiTFSI5DEC,Salt_LUMO,,0.2369,same SMILES + Ani_SMILES
+LiTFSI5DEC,Ani_BE,,-0.101271573,same SMILES + Ani_SMILES
+LiTFSI5DEC,Sol_BE,,-0.040064563,same SMILES + Ani_SMILES
+LiTFSI5DEC,Diff_BE,,-0.061207011,same SMILES + Ani_SMILES
+LiPF65DEC,Ani_HOMO,,-11.2273,same SMILES + Ani_SMILES
+LiPF65DEC,Ani_LUMO,,3.2699,same SMILES + Ani_SMILES
+LiPF65DEC,Salt_HOMO,,-13.5316,same SMILES + Ani_SMILES
+LiPF65DEC,Salt_LUMO,,0.162,same SMILES + Ani_SMILES
+LiPF65DEC,Ani_BE,,-0.085981942,same SMILES + Ani_SMILES
+LiPF65DEC,Sol_BE,,-0.040064563,same SMILES + Ani_SMILES
+LiPF65DEC,Diff_BE,,-0.045917379,same SMILES + Ani_SMILES
+LiFSI5DEC,Ani_HOMO,,-9.4608,same SMILES + Ani_SMILES
+LiFSI5DEC,Ani_LUMO,,2.7865,same SMILES + Ani_SMILES
+LiFSI5DEC,Salt_HOMO,,-11.4423,same SMILES + Ani_SMILES
+LiFSI5DEC,Salt_LUMO,,0.1579,same SMILES + Ani_SMILES
+LiFSI5DEC,Ani_BE,,-0.085642085,same SMILES + Ani_SMILES
+LiFSI5DEC,Sol_BE,,-0.040064563,same SMILES + Ani_SMILES
+LiFSI5DEC,Diff_BE,,-0.045577523,same SMILES + Ani_SMILES
+LiTFSI5GBL,Ani_HOMO,,-10.5164,same SMILES + Ani_SMILES
+LiTFSI5GBL,Ani_LUMO,,2.0195,same SMILES + Ani_SMILES
+LiTFSI5GBL,Salt_HOMO,,-11.3927,same SMILES + Ani_SMILES
+LiTFSI5GBL,Salt_LUMO,,0.4091,same SMILES + Ani_SMILES
+LiTFSI5GBL,Ani_BE,,-0.047854733,same SMILES + Ani_SMILES
+LiTFSI5GBL,Sol_BE,,-0.031228441,same SMILES + Ani_SMILES
+LiTFSI5GBL,Diff_BE,,-0.016626292,same SMILES + Ani_SMILES
+LiPF65GBL,Ani_HOMO,,-12.7291,same SMILES + Ani_SMILES
+LiPF65GBL,Ani_LUMO,,2.0168,same SMILES + Ani_SMILES
+LiPF65GBL,Salt_HOMO,,-13.631,same SMILES + Ani_SMILES
+LiPF65GBL,Salt_LUMO,,0.3354,same SMILES + Ani_SMILES
+LiPF65GBL,Ani_BE,,-0.029983655,same SMILES + Ani_SMILES
+LiPF65GBL,Sol_BE,,-0.031228441,same SMILES + Ani_SMILES
+LiPF65GBL,Diff_BE,,0.001244786,same SMILES + Ani_SMILES
+LiFSI5GBL,Ani_HOMO,,-10.7496,same SMILES + Ani_SMILES
+LiFSI5GBL,Ani_LUMO,,1.6598,same SMILES + Ani_SMILES
+LiFSI5GBL,Salt_HOMO,,-11.4612,same SMILES + Ani_SMILES
+LiFSI5GBL,Salt_LUMO,,0.3611,same SMILES + Ani_SMILES
+LiFSI5GBL,Ani_BE,,-0.034165418,same SMILES + Ani_SMILES
+LiFSI5GBL,Sol_BE,,-0.031228441,same SMILES + Ani_SMILES
+LiFSI5GBL,Diff_BE,,-0.002936977,same SMILES + Ani_SMILES
+LiTFSI5SL,Ani_HOMO,,-10.5192,same SMILES + Ani_SMILES
+LiTFSI5SL,Ani_LUMO,,2.0178,same SMILES + Ani_SMILES
+LiTFSI5SL,Salt_HOMO,,-11.3934,same SMILES + Ani_SMILES
+LiTFSI5SL,Salt_LUMO,,0.4094,same SMILES + Ani_SMILES
+LiTFSI5SL,Ani_BE,,-0.047751661,same SMILES + Ani_SMILES
+LiTFSI5SL,Sol_BE,,-0.031346625,same SMILES + Ani_SMILES
+LiTFSI5SL,Diff_BE,,-0.016405036,same SMILES + Ani_SMILES
+LiPF65SL,Ani_HOMO,,-12.7318,same SMILES + Ani_SMILES
+LiPF65SL,Ani_LUMO,,2.0145,same SMILES + Ani_SMILES
+LiPF65SL,Salt_HOMO,,-13.6312,same SMILES + Ani_SMILES
+LiPF65SL,Salt_LUMO,,0.3357,same SMILES + Ani_SMILES
+LiPF65SL,Ani_BE,,-0.029884742,same SMILES + Ani_SMILES
+LiPF65SL,Sol_BE,,-0.031346625,same SMILES + Ani_SMILES
+LiPF65SL,Diff_BE,,0.001461883,same SMILES + Ani_SMILES
+LiFSI5SL,Ani_HOMO,,-10.752,same SMILES + Ani_SMILES
+LiFSI5SL,Ani_LUMO,,1.6578,same SMILES + Ani_SMILES
+LiFSI5SL,Salt_HOMO,,-11.4614,same SMILES + Ani_SMILES
+LiFSI5SL,Salt_LUMO,,0.3615,same SMILES + Ani_SMILES
+LiFSI5SL,Ani_BE,,-0.034075252,same SMILES + Ani_SMILES
+LiFSI5SL,Sol_BE,,-0.031346625,same SMILES + Ani_SMILES
+LiFSI5SL,Diff_BE,,-0.002728627,same SMILES + Ani_SMILES
+LiFSI3DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI3EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiFSI3EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI3PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiFSI3PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiFSI3DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiFSI3DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiFSI3DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiFSI3DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI3FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiFSI3BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiFSI3BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiFSI3FEMC,MolWt,158.0190787,158.01907868,RDKit recompute
+LiFSI3FEMC,Electroneg,3.1060000000000003,3.246,RDKit recompute
+LiFSI3TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiFSI3TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiFSI3DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiFSI3DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiFSI3Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiFSI3EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiFSI3EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiFSI3VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI3GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiFSI3GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI3DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiFSI3DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiFSI3SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiFSI3SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiFSI3THF,MolWt,72.05751488,72.057514876,RDKit recompute
+LiFSI3THF,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiFSI3MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiFSI3EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiFSI3EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI3Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiFSI3Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiFSI3Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiFSI3Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiPF63DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF63EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiPF63EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF63PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiPF63PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiPF63DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiPF63DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiPF63DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiPF63DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF63FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiPF63BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiPF63BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiPF63FEMC,MolWt,158.0190787,158.01907868,RDKit recompute
+LiPF63FEMC,Electroneg,3.1060000000000003,3.246,RDKit recompute
+LiPF63TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiPF63TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiPF63DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiPF63DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiPF63Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiPF63EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiPF63EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiPF63VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF63GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiPF63GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF63DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiPF63DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiPF63SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiPF63SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiPF63THF,MolWt,72.05751488,72.057514876,RDKit recompute
+LiPF63THF,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiPF63MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiPF63EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiPF63EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF63Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiPF63Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiPF63Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiPF63Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiTFSI3DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI3DME,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3DME,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiTFSI3EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI3EC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3EC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiTFSI3PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiTFSI3PC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3PC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiTFSI3DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiTFSI3DEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3DEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiTFSI3DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI3DMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3DMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiTFSI3FEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3FEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiTFSI3BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiTFSI3BTFE,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3BTFE,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3FEMC,MolWt,158.0190787,158.01907868,RDKit recompute
+LiTFSI3FEMC,Electroneg,3.1060000000000003,3.246,RDKit recompute
+LiTFSI3FEMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3FEMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiTFSI3TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiTFSI3TTE,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3TTE,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiTFSI3DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiTFSI3DOL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3DOL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiTFSI3Diethyl ether,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3Diethyl ether,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiTFSI3EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiTFSI3EMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3EMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI3VC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3VC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiTFSI3GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI3GBL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3GBL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiTFSI3DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiTFSI3DMSO,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3DMSO,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiTFSI3SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiTFSI3SL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3SL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3THF,MolWt,72.05751488,72.057514876,RDKit recompute
+LiTFSI3THF,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiTFSI3THF,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3THF,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiTFSI3MTHF,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3MTHF,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiTFSI3EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI3EA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3EA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI3Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiTFSI3Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiTFSI3Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiTFSI3Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiTFSI3Diethoxyethane,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI3Diethoxyethane,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI2DME,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2DME,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiTFSI2EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI2EC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2EC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiTFSI2PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiTFSI2PC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2PC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiTFSI2DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiTFSI2DEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2DEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiTFSI2DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI2DMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2DMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiTFSI2FEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2FEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiTFSI2BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiTFSI2BTFE,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2BTFE,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2FEMC,MolWt,122.0379223,158.01907868,RDKit recompute
+LiTFSI2FEMC,ValElec,48.0,60,RDKit recompute
+LiTFSI2FEMC,MinParCharge,-0.437612384,-0.43760947624906427,RDKit recompute
+LiTFSI2FEMC,MaxParCharge,0.507570849,0.5078054213149875,RDKit recompute
+LiTFSI2FEMC,Electroneg,2.8875,3.246,RDKit recompute
+LiTFSI2FEMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2FEMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiTFSI2TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiTFSI2TTE,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2TTE,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiTFSI2DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiTFSI2DOL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2DOL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiTFSI2Diethyl ether,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2Diethyl ether,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiTFSI2EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiTFSI2EMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2EMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI2VC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2VC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiTFSI2GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI2GBL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2GBL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiTFSI2DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiTFSI2DMSO,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2DMSO,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiTFSI2SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiTFSI2SL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2SL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2THF,MolWt,72.05751488,72.057514876,RDKit recompute
+LiTFSI2THF,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiTFSI2THF,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2THF,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiTFSI2MTHF,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2MTHF,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiTFSI2EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI2EA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2EA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiTFSI2Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiTFSI2Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiTFSI2Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiTFSI2Diethoxyethane,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2Diethoxyethane,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2EFA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiTFSI2EFA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiTFSI2EFA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2EFA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2FEP,MolWt,120.0586577,120.058657748,RDKit recompute
+LiTFSI2FEP,Electroneg,2.7325,2.95125,RDKit recompute
+LiTFSI2FEP,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2FEP,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2FEA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiTFSI2FEA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiTFSI2FEA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2FEA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2MA,MolWt,74.03677943,74.036779432,RDKit recompute
+LiTFSI2MA,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiTFSI2MA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2MA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2DMF,MolWt,73.05276384,73.052763844,RDKit recompute
+LiTFSI2DMF,Electroneg,2.616,2.8259999999999996,RDKit recompute
+LiTFSI2DMF,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2DMF,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2DMA,MolWt,87.06841391,87.068413908,RDKit recompute
+LiTFSI2DMA,Electroneg,2.546666666666667,2.78,RDKit recompute
+LiTFSI2DMA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2DMA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2FEME,MolWt,122.0743078,122.074307812,RDKit recompute
+LiTFSI2FEME,Electroneg,2.7325,2.95125,RDKit recompute
+LiTFSI2FEME,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2FEME,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2DFEME,Electroneg,2.871111111111111,3.0655555555555556,RDKit recompute
+LiTFSI2DFEME,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2DFEME,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2EFEC,MolWt,136.0535724,136.053572368,RDKit recompute
+LiTFSI2EFEC,Electroneg,2.811111111111112,3.0055555555555555,RDKit recompute
+LiTFSI2EFEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2EFEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2EDFEC,MolWt,154.0441506,154.044150556,RDKit recompute
+LiTFSI2EDFEC,Electroneg,2.928,3.103,RDKit recompute
+LiTFSI2EDFEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2EDFEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI2FGBL,MolWt,104.0273576,104.02735762,RDKit recompute
+LiTFSI2FGBL,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiTFSI2FGBL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI2FGBL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiFSI3EFA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiFSI3EFA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiFSI3FEP,MolWt,120.0586577,120.058657748,RDKit recompute
+LiFSI3FEP,Electroneg,2.7325,2.95125,RDKit recompute
+LiFSI3FEA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiFSI3FEA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiFSI3MA,MolWt,74.03677943,74.036779432,RDKit recompute
+LiFSI3MA,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiFSI3DMF,MolWt,73.05276384,73.052763844,RDKit recompute
+LiFSI3DMF,Electroneg,2.616,2.8259999999999996,RDKit recompute
+LiFSI3DMA,MolWt,87.06841391,87.068413908,RDKit recompute
+LiFSI3DMA,Electroneg,2.546666666666667,2.78,RDKit recompute
+LiFSI3FEME,MolWt,122.0743078,122.074307812,RDKit recompute
+LiFSI3FEME,Electroneg,2.7325,2.95125,RDKit recompute
+LiFSI3DFEME,Electroneg,2.871111111111111,3.0655555555555556,RDKit recompute
+LiFSI3EFEC,MolWt,136.0535724,136.053572368,RDKit recompute
+LiFSI3EFEC,Electroneg,2.811111111111112,3.0055555555555555,RDKit recompute
+LiFSI3EDFEC,MolWt,154.0441506,154.044150556,RDKit recompute
+LiFSI3EDFEC,Electroneg,2.928,3.103,RDKit recompute
+LiFSI3FGBL,MolWt,104.0273576,104.02735762,RDKit recompute
+LiFSI3FGBL,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiFSI2DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI2EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiFSI2EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI2PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiFSI2PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiFSI2DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiFSI2DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiFSI2DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiFSI2DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI2FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiFSI2BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiFSI2BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiFSI2FEMC,MolWt,122.0379223,158.01907868,RDKit recompute
+LiFSI2FEMC,ValElec,48.0,60,RDKit recompute
+LiFSI2FEMC,MinParCharge,-0.437612384,-0.43760947624906427,RDKit recompute
+LiFSI2FEMC,MaxParCharge,0.507570849,0.5078054213149875,RDKit recompute
+LiFSI2FEMC,Electroneg,2.8875,3.246,RDKit recompute
+LiFSI2TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiFSI2TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiFSI2DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiFSI2DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiFSI2Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiFSI2EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiFSI2EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiFSI2VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI2GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiFSI2GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI2DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiFSI2DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiFSI2SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiFSI2SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiFSI2THF,MolWt,72.05751488,72.057514876,RDKit recompute
+LiFSI2THF,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiFSI2MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiFSI2EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiFSI2EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI2Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiFSI2Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiFSI2Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiFSI2Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiFSI2EFA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiFSI2EFA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiFSI2FEP,MolWt,120.0586577,120.058657748,RDKit recompute
+LiFSI2FEP,Electroneg,2.7325,2.95125,RDKit recompute
+LiFSI2FEA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiFSI2FEA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiFSI2MA,MolWt,74.03677943,74.036779432,RDKit recompute
+LiFSI2MA,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiFSI2DMF,MolWt,73.05276384,73.052763844,RDKit recompute
+LiFSI2DMF,Electroneg,2.616,2.8259999999999996,RDKit recompute
+LiFSI2DMA,MolWt,87.06841391,87.068413908,RDKit recompute
+LiFSI2DMA,Electroneg,2.546666666666667,2.78,RDKit recompute
+LiFSI2FEME,MolWt,122.0743078,122.074307812,RDKit recompute
+LiFSI2FEME,Electroneg,2.7325,2.95125,RDKit recompute
+LiFSI2DFEME,Electroneg,2.871111111111111,3.0655555555555556,RDKit recompute
+LiFSI2EFEC,MolWt,136.0535724,136.053572368,RDKit recompute
+LiFSI2EFEC,Electroneg,2.811111111111112,3.0055555555555555,RDKit recompute
+LiFSI2EDFEC,MolWt,154.0441506,154.044150556,RDKit recompute
+LiFSI2EDFEC,Electroneg,2.928,3.103,RDKit recompute
+LiFSI2FGBL,MolWt,104.0273576,104.02735762,RDKit recompute
+LiFSI2FGBL,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF63EFA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiPF63EFA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF63FEP,MolWt,120.0586577,120.058657748,RDKit recompute
+LiPF63FEP,Electroneg,2.7325,2.95125,RDKit recompute
+LiPF63FEA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiPF63FEA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF63MA,MolWt,74.03677943,74.036779432,RDKit recompute
+LiPF63MA,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiPF63DMF,MolWt,73.05276384,73.052763844,RDKit recompute
+LiPF63DMF,Electroneg,2.616,2.8259999999999996,RDKit recompute
+LiPF63DMA,MolWt,87.06841391,87.068413908,RDKit recompute
+LiPF63DMA,Electroneg,2.546666666666667,2.78,RDKit recompute
+LiPF63FEME,MolWt,122.0743078,122.074307812,RDKit recompute
+LiPF63FEME,Electroneg,2.7325,2.95125,RDKit recompute
+LiPF63DFEME,Electroneg,2.871111111111111,3.0655555555555556,RDKit recompute
+LiPF63EFEC,MolWt,136.0535724,136.053572368,RDKit recompute
+LiPF63EFEC,Electroneg,2.811111111111112,3.0055555555555555,RDKit recompute
+LiPF63EDFEC,MolWt,154.0441506,154.044150556,RDKit recompute
+LiPF63EDFEC,Electroneg,2.928,3.103,RDKit recompute
+LiPF63FGBL,MolWt,104.0273576,104.02735762,RDKit recompute
+LiPF63FGBL,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF62DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF62EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiPF62EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF62PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiPF62PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiPF62DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiPF62DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiPF62DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiPF62DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF62FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiPF62BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiPF62BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiPF62FEMC,MolWt,122.0379223,158.01907868,RDKit recompute
+LiPF62FEMC,ValElec,48.0,60,RDKit recompute
+LiPF62FEMC,MinParCharge,-0.437612384,-0.43760947624906427,RDKit recompute
+LiPF62FEMC,MaxParCharge,0.507570849,0.5078054213149875,RDKit recompute
+LiPF62FEMC,Electroneg,2.8875,3.246,RDKit recompute
+LiPF62TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiPF62TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiPF62DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiPF62DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiPF62Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiPF62EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiPF62EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiPF62VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF62GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiPF62GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF62DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiPF62DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiPF62SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiPF62SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiPF62THF,MolWt,72.05751488,72.057514876,RDKit recompute
+LiPF62THF,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiPF62MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiPF62EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiPF62EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF62Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiPF62Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiPF62Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiPF62Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiPF62EFA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiPF62EFA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF62FEP,MolWt,120.0586577,120.058657748,RDKit recompute
+LiPF62FEP,Electroneg,2.7325,2.95125,RDKit recompute
+LiPF62FEA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiPF62FEA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF62MA,MolWt,74.03677943,74.036779432,RDKit recompute
+LiPF62MA,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiPF62DMF,MolWt,73.05276384,73.052763844,RDKit recompute
+LiPF62DMF,Electroneg,2.616,2.8259999999999996,RDKit recompute
+LiPF62DMA,MolWt,87.06841391,87.068413908,RDKit recompute
+LiPF62DMA,Electroneg,2.546666666666667,2.78,RDKit recompute
+LiPF62FEME,MolWt,122.0743078,122.074307812,RDKit recompute
+LiPF62FEME,Electroneg,2.7325,2.95125,RDKit recompute
+LiPF62DFEME,Electroneg,2.871111111111111,3.0655555555555556,RDKit recompute
+LiPF62EFEC,MolWt,136.0535724,136.053572368,RDKit recompute
+LiPF62EFEC,Electroneg,2.811111111111112,3.0055555555555555,RDKit recompute
+LiPF62EDFEC,MolWt,154.0441506,154.044150556,RDKit recompute
+LiPF62EDFEC,Electroneg,2.928,3.103,RDKit recompute
+LiPF62FGBL,MolWt,104.0273576,104.02735762,RDKit recompute
+LiPF62FGBL,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiFSI5DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI5EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiFSI5EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI5PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiFSI5PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiFSI5DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiFSI5DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiFSI5DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiFSI5DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI5FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiFSI5BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiFSI5BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiFSI5FEMC,MolWt,122.0379223,158.01907868,RDKit recompute
+LiFSI5FEMC,ValElec,48.0,60,RDKit recompute
+LiFSI5FEMC,MinParCharge,-0.437612384,-0.43760947624906427,RDKit recompute
+LiFSI5FEMC,MaxParCharge,0.507570849,0.5078054213149875,RDKit recompute
+LiFSI5FEMC,Electroneg,2.8875,3.246,RDKit recompute
+LiFSI5TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiFSI5TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiFSI5DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiFSI5DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiFSI5Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiFSI5EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiFSI5EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiFSI5VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiFSI5GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiFSI5GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI5DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiFSI5DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiFSI5SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiFSI5SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiFSI5THF,MolWt,,72.057514876,RDKit recompute
+LiFSI5THF,ValElec,,30,RDKit recompute
+LiFSI5THF,MinParCharge,,-0.3814493819627182,RDKit recompute
+LiFSI5THF,MaxParCharge,,0.046638169849841704,RDKit recompute
+LiFSI5THF,Electroneg,,2.7279999999999998,RDKit recompute
+LiFSI5THF,MolWt_Ani,,179.92422949991,RDKit recompute
+LiFSI5THF,ValElec_Ani,,56,RDKit recompute
+LiFSI5THF,MaxParCharge_Ani,,0.24125464899974858,RDKit recompute
+LiFSI5THF,MinParCharge_Ani,,-0.3793121990657639,RDKit recompute
+LiFSI5THF,Electroneg_Ani,,3.3244444444444445,RDKit recompute
+LiFSI5MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiFSI5EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiFSI5EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiFSI5Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiFSI5Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiFSI5Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiFSI5Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiFSI5EFA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiFSI5EFA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiFSI5FEP,MolWt,120.0586577,120.058657748,RDKit recompute
+LiFSI5FEP,Electroneg,2.7325,2.95125,RDKit recompute
+LiFSI5FEA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiFSI5FEA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiFSI5MA,MolWt,74.03677943,74.036779432,RDKit recompute
+LiFSI5MA,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiFSI5DMF,MolWt,73.05276384,73.052763844,RDKit recompute
+LiFSI5DMF,Electroneg,2.616,2.8259999999999996,RDKit recompute
+LiFSI5DMA,MolWt,87.06841391,87.068413908,RDKit recompute
+LiFSI5DMA,Electroneg,2.546666666666667,2.78,RDKit recompute
+LiFSI5FEME,MolWt,122.0743078,122.074307812,RDKit recompute
+LiFSI5FEME,Electroneg,2.7325,2.95125,RDKit recompute
+LiFSI5DFEME,Electroneg,2.871111111111111,3.0655555555555556,RDKit recompute
+LiFSI5EFEC,MolWt,136.0535724,136.053572368,RDKit recompute
+LiFSI5EFEC,Electroneg,2.811111111111112,3.0055555555555555,RDKit recompute
+LiFSI5EDFEC,MolWt,154.0441506,154.044150556,RDKit recompute
+LiFSI5EDFEC,Electroneg,2.928,3.103,RDKit recompute
+LiFSI5FGBL,MolWt,104.0273576,104.02735762,RDKit recompute
+LiFSI5FGBL,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF65DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF65EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiPF65EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF65PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiPF65PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiPF65DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiPF65DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiPF65DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiPF65DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF65FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiPF65BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiPF65BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiPF65FEMC,MolWt,122.0379223,158.01907868,RDKit recompute
+LiPF65FEMC,ValElec,48.0,60,RDKit recompute
+LiPF65FEMC,MinParCharge,-0.437612384,-0.43760947624906427,RDKit recompute
+LiPF65FEMC,MaxParCharge,0.507570849,0.5078054213149875,RDKit recompute
+LiPF65FEMC,Electroneg,2.8875,3.246,RDKit recompute
+LiPF65TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiPF65TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiPF65DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiPF65DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiPF65Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiPF65EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiPF65EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiPF65VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiPF65GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiPF65GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF65DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiPF65DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiPF65SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiPF65SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiPF65THF,MolWt,72.05751488,72.057514876,RDKit recompute
+LiPF65THF,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiPF65MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiPF65EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiPF65EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiPF65Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiPF65Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiPF65Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiPF65Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiPF65EFA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiPF65EFA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF65FEP,MolWt,120.0586577,120.058657748,RDKit recompute
+LiPF65FEP,Electroneg,2.7325,2.95125,RDKit recompute
+LiPF65FEA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiPF65FEA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiPF65MA,MolWt,,74.036779432,RDKit recompute
+LiPF65MA,ValElec,,30,RDKit recompute
+LiPF65MA,MinParCharge,,-0.46919810705104836,RDKit recompute
+LiPF65MA,MaxParCharge,,0.3018471669894446,RDKit recompute
+LiPF65MA,Electroneg,,2.9059999999999997,RDKit recompute
+LiPF65MA,MolWt_Ani,,144.96472952991002,RDKit recompute
+LiPF65MA,ValElec_Ani,,48,RDKit recompute
+LiPF65MA,Electroneg_Ani,,3.724285714285714,RDKit recompute
+LiPF65DMF,MolWt,73.05276384,73.052763844,RDKit recompute
+LiPF65DMF,Electroneg,2.616,2.8259999999999996,RDKit recompute
+LiPF65DMA,MolWt,87.06841391,87.068413908,RDKit recompute
+LiPF65DMA,Electroneg,2.546666666666667,2.78,RDKit recompute
+LiPF65FEME,MolWt,122.0743078,122.074307812,RDKit recompute
+LiPF65FEME,Electroneg,2.7325,2.95125,RDKit recompute
+LiPF65DFEME,Electroneg,2.871111111111111,3.0655555555555556,RDKit recompute
+LiPF65EFEC,MolWt,136.0535724,136.053572368,RDKit recompute
+LiPF65EFEC,Electroneg,2.811111111111112,3.0055555555555555,RDKit recompute
+LiPF65EDFEC,MolWt,154.0441506,154.044150556,RDKit recompute
+LiPF65EDFEC,Electroneg,2.928,3.103,RDKit recompute
+LiPF65FGBL,MolWt,104.0273576,104.02735762,RDKit recompute
+LiPF65FGBL,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiTFSI5DME,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI5DME,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5DME,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5EC,MolWt,88.01604399,88.016043988,RDKit recompute
+LiTFSI5EC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI5EC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5EC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5PC,MolWt,102.0316941,102.031694052,RDKit recompute
+LiTFSI5PC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiTFSI5PC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5PC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5DEC,MolWt,118.0629942,118.06299418,RDKit recompute
+LiTFSI5DEC,Electroneg,2.665,2.88375,RDKit recompute
+LiTFSI5DEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5DEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5DMC,MolWt,90.03169405,90.031694052,RDKit recompute
+LiTFSI5DMC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI5DMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5DMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5FEC,Electroneg,2.985714285714286,3.1357142857142857,RDKit recompute
+LiTFSI5FEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5FEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5BTFE,MolWt,182.0166341,182.016634068,RDKit recompute
+LiTFSI5BTFE,Electroneg,3.2836363636363632,3.4109090909090907,RDKit recompute
+LiTFSI5BTFE,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5BTFE,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5FEMC,MolWt,122.0379223,158.01907868,RDKit recompute
+LiTFSI5FEMC,ValElec,48.0,60,RDKit recompute
+LiTFSI5FEMC,MinParCharge,-0.437612384,-0.43760947624906427,RDKit recompute
+LiTFSI5FEMC,MaxParCharge,0.507570849,0.5078054213149875,RDKit recompute
+LiTFSI5FEMC,Electroneg,2.8875,3.246,RDKit recompute
+LiTFSI5FEMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5FEMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5TTE,MolWt,232.0134405,232.013440508,RDKit recompute
+LiTFSI5TTE,Electroneg,3.3057142857142856,3.4307142857142856,RDKit recompute
+LiTFSI5TTE,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5TTE,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5DOL,MolWt,74.03677943,74.036779432,RDKit recompute
+LiTFSI5DOL,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiTFSI5DOL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5DOL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5Diethyl ether,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiTFSI5Diethyl ether,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5Diethyl ether,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5EMC,MolWt,104.0473441,104.047344116,RDKit recompute
+LiTFSI5EMC,Electroneg,2.731428571428572,2.9314285714285715,RDKit recompute
+LiTFSI5EMC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5EMC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5VC,Electroneg,2.8200000000000003,2.9949999999999997,RDKit recompute
+LiTFSI5VC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5VC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5GBL,MolWt,86.03677943,86.036779432,RDKit recompute
+LiTFSI5GBL,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI5GBL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5GBL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5DMSO,MolWt,78.01393581,78.013935812,RDKit recompute
+LiTFSI5DMSO,Electroneg,2.605,2.78,RDKit recompute
+LiTFSI5DMSO,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5DMSO,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5SL,MolWt,120.0245005,120.024500496,RDKit recompute
+LiTFSI5SL,Electroneg,2.608571428571429,2.8085714285714287,RDKit recompute
+LiTFSI5SL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5SL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5THF,MolWt,72.05751488,72.057514876,RDKit recompute
+LiTFSI5THF,Electroneg,2.448,2.7279999999999998,RDKit recompute
+LiTFSI5THF,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5THF,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5MTHF,Electroneg,2.4066666666666667,2.6983333333333337,RDKit recompute
+LiTFSI5MTHF,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5MTHF,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5EA,MolWt,88.0524295,88.052429496,RDKit recompute
+LiTFSI5EA,Electroneg,2.6133333333333333,2.8466666666666662,RDKit recompute
+LiTFSI5EA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5EA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5Diethoxyethane,MolWt,118.0993797,118.099379688,RDKit recompute
+LiTFSI5Diethoxyethane,MinParCharge,-0.353261603,-0.379346718645991,RDKit recompute
+LiTFSI5Diethoxyethane,MaxParCharge,0.1542551713858135,0.06997929385611126,RDKit recompute
+LiTFSI5Diethoxyethane,Electroneg,2.51,2.7725,RDKit recompute
+LiTFSI5Diethoxyethane,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5Diethoxyethane,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5EFA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiTFSI5EFA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiTFSI5EFA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5EFA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5FEP,MolWt,120.0586577,120.058657748,RDKit recompute
+LiTFSI5FEP,Electroneg,2.7325,2.95125,RDKit recompute
+LiTFSI5FEP,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5FEP,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5FEA,MolWt,106.0430077,106.043007684,RDKit recompute
+LiTFSI5FEA,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiTFSI5FEA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5FEA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5MA,MolWt,74.03677943,74.036779432,RDKit recompute
+LiTFSI5MA,Electroneg,2.696,2.9059999999999997,RDKit recompute
+LiTFSI5MA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5MA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5DMF,MolWt,73.05276384,73.052763844,RDKit recompute
+LiTFSI5DMF,Electroneg,2.616,2.8259999999999996,RDKit recompute
+LiTFSI5DMF,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5DMF,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5DMA,MolWt,87.06841391,87.068413908,RDKit recompute
+LiTFSI5DMA,Electroneg,2.546666666666667,2.78,RDKit recompute
+LiTFSI5DMA,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5DMA,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5FEME,MolWt,122.0743078,122.074307812,RDKit recompute
+LiTFSI5FEME,Electroneg,2.7325,2.95125,RDKit recompute
+LiTFSI5FEME,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5FEME,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5DFEME,Electroneg,2.871111111111111,3.0655555555555556,RDKit recompute
+LiTFSI5DFEME,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5DFEME,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5EFEC,MolWt,136.0535724,136.053572368,RDKit recompute
+LiTFSI5EFEC,Electroneg,2.811111111111112,3.0055555555555555,RDKit recompute
+LiTFSI5EFEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5EFEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5EDFEC,MolWt,154.0441506,154.044150556,RDKit recompute
+LiTFSI5EDFEC,Electroneg,2.928,3.103,RDKit recompute
+LiTFSI5EDFEC,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5EDFEC,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiTFSI5FGBL,MolWt,104.0273576,104.02735762,RDKit recompute
+LiTFSI5FGBL,Electroneg,2.8085714285714287,3.0085714285714285,RDKit recompute
+LiTFSI5FGBL,MolWt_Ani,279.9178424,279.91784237991,RDKit recompute
+LiTFSI5FGBL,Electroneg_Ani,3.349333333333333,3.396,RDKit recompute
+LiFSI3DMSO,O,0.1666666666666666,0.1794871794871795,atom fraction recompute
+LiFSI3DMSO,sO,0.071428571,0.07692307692307693,atom fraction recompute
+LiFSI3DMSO,aO,0.095238095,0.10256410256410256,atom fraction recompute
+LiFSI3DMSO,sC,0.1428571428571428,0.15384615384615385,atom fraction recompute
+LiFSI3DMSO,F,0.0476190476190476,0.05128205128205128,atom fraction recompute
+LiFSI3DMSO,aF,0.0476190476190476,0.05128205128205128,atom fraction recompute
+LiPF63DME,O,0.1111111111111111,0.10909090909090909,atom fraction recompute
+LiPF63DME,sO,0.1111111111111111,0.10909090909090909,atom fraction recompute
+LiPF63DME,sC,0.2222222222222222,0.21818181818181817,atom fraction recompute
+LiPF63DME,F,0.092592593,0.10909090909090909,atom fraction recompute
+LiPF63DME,aF,0.092592593,0.10909090909090909,atom fraction recompute
+LiPF63EC,O,0.25,0.24324324324324326,atom fraction recompute
+LiPF63EC,sO,0.25,0.24324324324324326,atom fraction recompute
+LiPF63EC,sC,0.25,0.24324324324324326,atom fraction recompute
+LiPF63EC,F,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF63EC,aF,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF63PC,O,0.2,0.1956521739130435,atom fraction recompute
+LiPF63PC,sO,0.2,0.1956521739130435,atom fraction recompute
+LiPF63PC,sC,0.2666666666666666,0.2608695652173913,atom fraction recompute
+LiPF63PC,F,0.1111111111111111,0.13043478260869565,atom fraction recompute
+LiPF63PC,aF,0.1111111111111111,0.13043478260869565,atom fraction recompute
+LiPF63DEC,O,0.15,0.14754098360655737,atom fraction recompute
+LiPF63DEC,sO,0.15,0.14754098360655737,atom fraction recompute
+LiPF63DEC,sC,0.25,0.2459016393442623,atom fraction recompute
+LiPF63DEC,F,0.083333333,0.09836065573770492,atom fraction recompute
+LiPF63DEC,aF,0.083333333,0.09836065573770492,atom fraction recompute
+LiPF63DMC,O,0.2142857142857142,0.20930232558139536,atom fraction recompute
+LiPF63DMC,sO,0.2142857142857142,0.20930232558139536,atom fraction recompute
+LiPF63DMC,sC,0.2142857142857142,0.20930232558139536,atom fraction recompute
+LiPF63DMC,F,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF63DMC,aF,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF63FEC,O,0.25,0.24324324324324326,atom fraction recompute
+LiPF63FEC,sO,0.25,0.24324324324324326,atom fraction recompute
+LiPF63FEC,sC,0.25,0.24324324324324326,atom fraction recompute
+LiPF63FEC,F,0.2222222222222222,0.24324324324324326,atom fraction recompute
+LiPF63FEC,sF,0.083333333,0.08108108108108109,atom fraction recompute
+LiPF63FEC,aF,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF63BTFE,O,0.0588235294117647,0.057692307692307696,atom fraction recompute
+LiPF63BTFE,sO,0.0588235294117647,0.057692307692307696,atom fraction recompute
+LiPF63BTFE,sC,0.2352941176470588,0.23076923076923078,atom fraction recompute
+LiPF63BTFE,F,0.4509803921568627,0.46153846153846156,atom fraction recompute
+LiPF63BTFE,sF,0.3529411764705882,0.34615384615384615,atom fraction recompute
+LiPF63BTFE,aF,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63FEMC,O,0.1764705882352941,0.17307692307692307,atom fraction recompute
+LiPF63FEMC,sO,0.1764705882352941,0.17307692307692307,atom fraction recompute
+LiPF63FEMC,sC,0.2352941176470588,0.23076923076923078,atom fraction recompute
+LiPF63FEMC,F,0.2745098039215686,0.28846153846153844,atom fraction recompute
+LiPF63FEMC,sF,0.1764705882352941,0.17307692307692307,atom fraction recompute
+LiPF63FEMC,aF,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63TTE,O,0.05,0.04918032786885246,atom fraction recompute
+LiPF63TTE,sO,0.05,0.04918032786885246,atom fraction recompute
+LiPF63TTE,sC,0.25,0.2459016393442623,atom fraction recompute
+LiPF63TTE,F,0.4833333333333333,0.4918032786885246,atom fraction recompute
+LiPF63TTE,sF,0.4,0.39344262295081966,atom fraction recompute
+LiPF63TTE,aF,0.083333333,0.09836065573770492,atom fraction recompute
+LiPF63DOL,O,0.1538461538461538,0.15,atom fraction recompute
+LiPF63DOL,sO,0.1538461538461538,0.15,atom fraction recompute
+LiPF63DOL,sC,0.2307692307692307,0.225,atom fraction recompute
+LiPF63DOL,F,0.1282051282051282,0.15,atom fraction recompute
+LiPF63DOL,aF,0.1282051282051282,0.15,atom fraction recompute
+LiPF63Diethyl ether,O,0.0588235294117647,0.057692307692307696,atom fraction recompute
+LiPF63Diethyl ether,sO,0.0588235294117647,0.057692307692307696,atom fraction recompute
+LiPF63Diethyl ether,sC,0.2352941176470588,0.23076923076923078,atom fraction recompute
+LiPF63Diethyl ether,F,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63Diethyl ether,aF,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63EMC,O,0.1764705882352941,0.17307692307692307,atom fraction recompute
+LiPF63EMC,sO,0.1764705882352941,0.17307692307692307,atom fraction recompute
+LiPF63EMC,sC,0.2352941176470588,0.23076923076923078,atom fraction recompute
+LiPF63EMC,F,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63EMC,aF,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63VC,O,0.3,0.2903225806451613,atom fraction recompute
+LiPF63VC,sO,0.3,0.2903225806451613,atom fraction recompute
+LiPF63VC,sC,0.3,0.2903225806451613,atom fraction recompute
+LiPF63VC,F,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiPF63VC,aF,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiPF63GBL,O,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF63GBL,sO,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF63GBL,sC,0.2857142857142857,0.27906976744186046,atom fraction recompute
+LiPF63GBL,F,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF63GBL,aF,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF63DMSO,O,0.076923077,0.08108108108108109,atom fraction recompute
+LiPF63DMSO,sO,0.076923077,0.08108108108108109,atom fraction recompute
+LiPF63DMSO,sC,0.1538461538461538,0.16216216216216217,atom fraction recompute
+LiPF63DMSO,F,0.1282051282051282,0.16216216216216217,atom fraction recompute
+LiPF63DMSO,aF,0.1282051282051282,0.16216216216216217,atom fraction recompute
+LiPF63SL,O,0.1176470588235294,0.11538461538461539,atom fraction recompute
+LiPF63SL,sO,0.1176470588235294,0.11538461538461539,atom fraction recompute
+LiPF63SL,sC,0.2352941176470588,0.23076923076923078,atom fraction recompute
+LiPF63SL,F,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63SL,aF,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63THF,O,0.066666667,0.06521739130434782,atom fraction recompute
+LiPF63THF,sO,0.066666667,0.06521739130434782,atom fraction recompute
+LiPF63THF,sC,0.2666666666666666,0.2608695652173913,atom fraction recompute
+LiPF63THF,F,0.1111111111111111,0.13043478260869565,atom fraction recompute
+LiPF63THF,aF,0.1111111111111111,0.13043478260869565,atom fraction recompute
+LiPF63MTHF,O,0.055555556,0.05454545454545454,atom fraction recompute
+LiPF63MTHF,sO,0.055555556,0.05454545454545454,atom fraction recompute
+LiPF63MTHF,sC,0.2777777777777778,0.2727272727272727,atom fraction recompute
+LiPF63MTHF,F,0.092592593,0.10909090909090909,atom fraction recompute
+LiPF63MTHF,aF,0.092592593,0.10909090909090909,atom fraction recompute
+LiPF63EA,O,0.125,0.12244897959183673,atom fraction recompute
+LiPF63EA,sO,0.125,0.12244897959183673,atom fraction recompute
+LiPF63EA,sC,0.25,0.24489795918367346,atom fraction recompute
+LiPF63EA,F,0.1041666666666666,0.12244897959183673,atom fraction recompute
+LiPF63EA,aF,0.1041666666666666,0.12244897959183673,atom fraction recompute
+LiPF63Diethoxyethane,O,0.083333333,0.0821917808219178,atom fraction recompute
+LiPF63Diethoxyethane,sO,0.083333333,0.0821917808219178,atom fraction recompute
+LiPF63Diethoxyethane,sC,0.25,0.2465753424657534,atom fraction recompute
+LiPF63Diethoxyethane,F,0.069444444,0.0821917808219178,atom fraction recompute
+LiPF63Diethoxyethane,aF,0.069444444,0.0821917808219178,atom fraction recompute
+LiTFSI3DMSO,O,0.1521739130434782,0.16279069767441862,atom fraction recompute
+LiTFSI3DMSO,sO,0.065217391,0.06976744186046512,atom fraction recompute
+LiTFSI3DMSO,aO,0.086956522,0.09302325581395349,atom fraction recompute
+LiTFSI3DMSO,sC,0.1304347826086956,0.13953488372093023,atom fraction recompute
+LiTFSI3DMSO,F,0.1304347826086956,0.13953488372093023,atom fraction recompute
+LiTFSI3DMSO,aF,0.1304347826086956,0.13953488372093023,atom fraction recompute
+LiTFSI2DMSO,O,0.1714285714285714,0.18181818181818182,atom fraction recompute
+LiTFSI2DMSO,sO,0.057142857,0.06060606060606061,atom fraction recompute
+LiTFSI2DMSO,aO,0.1142857142857142,0.12121212121212122,atom fraction recompute
+LiTFSI2DMSO,sC,0.1142857142857142,0.12121212121212122,atom fraction recompute
+LiTFSI2DMSO,F,0.1714285714285714,0.18181818181818182,atom fraction recompute
+LiTFSI2DMSO,aF,0.1714285714285714,0.18181818181818182,atom fraction recompute
+LiFSI2DMSO,O,0.1935483870967742,0.20689655172413793,atom fraction recompute
+LiFSI2DMSO,sO,0.064516129,0.06896551724137931,atom fraction recompute
+LiFSI2DMSO,aO,0.1290322580645161,0.13793103448275862,atom fraction recompute
+LiFSI2DMSO,sC,0.1290322580645161,0.13793103448275862,atom fraction recompute
+LiFSI2DMSO,F,0.064516129,0.06896551724137931,atom fraction recompute
+LiFSI2DMSO,aF,0.064516129,0.06896551724137931,atom fraction recompute
+LiPF63EFA,O,0.125,0.12244897959183673,atom fraction recompute
+LiPF63EFA,sO,0.125,0.12244897959183673,atom fraction recompute
+LiPF63EFA,sC,0.25,0.24489795918367346,atom fraction recompute
+LiPF63EFA,F,0.1666666666666666,0.1836734693877551,atom fraction recompute
+LiPF63EFA,sF,0.0625,0.061224489795918366,atom fraction recompute
+LiPF63EFA,aF,0.1041666666666666,0.12244897959183673,atom fraction recompute
+LiPF63FEP,O,0.1052631578947368,0.10344827586206896,atom fraction recompute
+LiPF63FEP,sO,0.1052631578947368,0.10344827586206896,atom fraction recompute
+LiPF63FEP,sC,0.2631578947368421,0.25862068965517243,atom fraction recompute
+LiPF63FEP,F,0.1403508771929824,0.15517241379310345,atom fraction recompute
+LiPF63FEP,sF,0.052631579,0.05172413793103448,atom fraction recompute
+LiPF63FEP,aF,0.087719298,0.10344827586206896,atom fraction recompute
+LiPF63FEA,O,0.125,0.12244897959183673,atom fraction recompute
+LiPF63FEA,sO,0.125,0.12244897959183673,atom fraction recompute
+LiPF63FEA,sC,0.25,0.24489795918367346,atom fraction recompute
+LiPF63FEA,F,0.1666666666666666,0.1836734693877551,atom fraction recompute
+LiPF63FEA,sF,0.0625,0.061224489795918366,atom fraction recompute
+LiPF63FEA,aF,0.1041666666666666,0.12244897959183673,atom fraction recompute
+LiPF63MA,O,0.1538461538461538,0.15,atom fraction recompute
+LiPF63MA,sO,0.1538461538461538,0.15,atom fraction recompute
+LiPF63MA,sC,0.2307692307692307,0.225,atom fraction recompute
+LiPF63MA,F,0.1282051282051282,0.15,atom fraction recompute
+LiPF63MA,aF,0.1282051282051282,0.15,atom fraction recompute
+LiPF63DMF,O,0.071428571,0.06976744186046512,atom fraction recompute
+LiPF63DMF,sO,0.071428571,0.06976744186046512,atom fraction recompute
+LiPF63DMF,sC,0.2142857142857142,0.20930232558139536,atom fraction recompute
+LiPF63DMF,F,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF63DMF,aF,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF63DMA,O,0.0588235294117647,0.057692307692307696,atom fraction recompute
+LiPF63DMA,sO,0.0588235294117647,0.057692307692307696,atom fraction recompute
+LiPF63DMA,sC,0.2352941176470588,0.23076923076923078,atom fraction recompute
+LiPF63DMA,F,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63DMA,aF,0.098039216,0.11538461538461539,atom fraction recompute
+LiPF63FEME,O,0.095238095,0.09375,atom fraction recompute
+LiPF63FEME,sO,0.095238095,0.09375,atom fraction recompute
+LiPF63FEME,sC,0.238095238095238,0.234375,atom fraction recompute
+LiPF63FEME,F,0.1269841269841269,0.140625,atom fraction recompute
+LiPF63FEME,sF,0.0476190476190476,0.046875,atom fraction recompute
+LiPF63FEME,aF,0.079365079,0.09375,atom fraction recompute
+LiPF63DFEME,O,0.095238095,0.09375,atom fraction recompute
+LiPF63DFEME,sO,0.095238095,0.09375,atom fraction recompute
+LiPF63DFEME,sC,0.238095238095238,0.234375,atom fraction recompute
+LiPF63DFEME,F,0.1746031746031746,0.1875,atom fraction recompute
+LiPF63DFEME,sF,0.095238095,0.09375,atom fraction recompute
+LiPF63DFEME,aF,0.079365079,0.09375,atom fraction recompute
+LiPF63EFEC,O,0.15,0.14754098360655737,atom fraction recompute
+LiPF63EFEC,sO,0.15,0.14754098360655737,atom fraction recompute
+LiPF63EFEC,sC,0.25,0.2459016393442623,atom fraction recompute
+LiPF63EFEC,F,0.1333333333333333,0.14754098360655737,atom fraction recompute
+LiPF63EFEC,sF,0.05,0.04918032786885246,atom fraction recompute
+LiPF63EFEC,aF,0.083333333,0.09836065573770492,atom fraction recompute
+LiPF63EDFEC,O,0.15,0.14754098360655737,atom fraction recompute
+LiPF63EDFEC,sO,0.15,0.14754098360655737,atom fraction recompute
+LiPF63EDFEC,sC,0.25,0.2459016393442623,atom fraction recompute
+LiPF63EDFEC,F,0.1833333333333333,0.19672131147540983,atom fraction recompute
+LiPF63EDFEC,sF,0.1,0.09836065573770492,atom fraction recompute
+LiPF63EDFEC,aF,0.083333333,0.09836065573770492,atom fraction recompute
+LiPF63FGBL,O,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF63FGBL,sO,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF63FGBL,sC,0.2857142857142857,0.27906976744186046,atom fraction recompute
+LiPF63FGBL,F,0.1904761904761904,0.20930232558139536,atom fraction recompute
+LiPF63FGBL,sF,0.071428571,0.06976744186046512,atom fraction recompute
+LiPF63FGBL,aF,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF62DME,O,0.1052631578947368,0.10256410256410256,atom fraction recompute
+LiPF62DME,sO,0.1052631578947368,0.10256410256410256,atom fraction recompute
+LiPF62DME,sC,0.2105263157894736,0.20512820512820512,atom fraction recompute
+LiPF62DME,F,0.131578947368421,0.15384615384615385,atom fraction recompute
+LiPF62DME,aF,0.131578947368421,0.15384615384615385,atom fraction recompute
+LiPF62EC,O,0.2307692307692307,0.2222222222222222,atom fraction recompute
+LiPF62EC,sO,0.2307692307692307,0.2222222222222222,atom fraction recompute
+LiPF62EC,sC,0.2307692307692307,0.2222222222222222,atom fraction recompute
+LiPF62EC,F,0.1923076923076923,0.2222222222222222,atom fraction recompute
+LiPF62EC,aF,0.1923076923076923,0.2222222222222222,atom fraction recompute
+LiPF62PC,O,0.1875,0.18181818181818182,atom fraction recompute
+LiPF62PC,sO,0.1875,0.18181818181818182,atom fraction recompute
+LiPF62PC,sC,0.25,0.24242424242424243,atom fraction recompute
+LiPF62PC,F,0.15625,0.18181818181818182,atom fraction recompute
+LiPF62PC,aF,0.15625,0.18181818181818182,atom fraction recompute
+LiPF62DEC,O,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF62DEC,sO,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF62DEC,sC,0.238095238095238,0.23255813953488372,atom fraction recompute
+LiPF62DEC,F,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF62DEC,aF,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF62DMC,O,0.2,0.1935483870967742,atom fraction recompute
+LiPF62DMC,sO,0.2,0.1935483870967742,atom fraction recompute
+LiPF62DMC,sC,0.2,0.1935483870967742,atom fraction recompute
+LiPF62DMC,F,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiPF62DMC,aF,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiPF62FEC,O,0.2307692307692307,0.2222222222222222,atom fraction recompute
+LiPF62FEC,sO,0.2307692307692307,0.2222222222222222,atom fraction recompute
+LiPF62FEC,sC,0.2307692307692307,0.2222222222222222,atom fraction recompute
+LiPF62FEC,F,0.2692307692307692,0.2962962962962963,atom fraction recompute
+LiPF62FEC,sF,0.076923077,0.07407407407407407,atom fraction recompute
+LiPF62FEC,aF,0.1923076923076923,0.2222222222222222,atom fraction recompute
+LiPF62BTFE,O,0.055555556,0.05405405405405406,atom fraction recompute
+LiPF62BTFE,sO,0.055555556,0.05405405405405406,atom fraction recompute
+LiPF62BTFE,sC,0.2222222222222222,0.21621621621621623,atom fraction recompute
+LiPF62BTFE,F,0.4722222222222222,0.4864864864864865,atom fraction recompute
+LiPF62BTFE,sF,0.3333333333333333,0.32432432432432434,atom fraction recompute
+LiPF62BTFE,aF,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62FEMC,O,0.1666666666666666,0.16216216216216217,atom fraction recompute
+LiPF62FEMC,sO,0.1666666666666666,0.16216216216216217,atom fraction recompute
+LiPF62FEMC,sC,0.2222222222222222,0.21621621621621623,atom fraction recompute
+LiPF62FEMC,F,0.3055555555555556,0.32432432432432434,atom fraction recompute
+LiPF62FEMC,sF,0.1666666666666666,0.16216216216216217,atom fraction recompute
+LiPF62FEMC,aF,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62TTE,O,0.0476190476190476,0.046511627906976744,atom fraction recompute
+LiPF62TTE,sO,0.0476190476190476,0.046511627906976744,atom fraction recompute
+LiPF62TTE,sC,0.238095238095238,0.23255813953488372,atom fraction recompute
+LiPF62TTE,F,0.5,0.5116279069767442,atom fraction recompute
+LiPF62TTE,sF,0.3809523809523809,0.37209302325581395,atom fraction recompute
+LiPF62TTE,aF,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF62DOL,O,0.1428571428571428,0.13793103448275862,atom fraction recompute
+LiPF62DOL,sO,0.1428571428571428,0.13793103448275862,atom fraction recompute
+LiPF62DOL,sC,0.2142857142857142,0.20689655172413793,atom fraction recompute
+LiPF62DOL,F,0.1785714285714285,0.20689655172413793,atom fraction recompute
+LiPF62DOL,aF,0.1785714285714285,0.20689655172413793,atom fraction recompute
+LiPF62Diethyl ether,O,0.055555556,0.05405405405405406,atom fraction recompute
+LiPF62Diethyl ether,sO,0.055555556,0.05405405405405406,atom fraction recompute
+LiPF62Diethyl ether,sC,0.2222222222222222,0.21621621621621623,atom fraction recompute
+LiPF62Diethyl ether,F,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62Diethyl ether,aF,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62EMC,O,0.1666666666666666,0.16216216216216217,atom fraction recompute
+LiPF62EMC,sO,0.1666666666666666,0.16216216216216217,atom fraction recompute
+LiPF62EMC,sC,0.2222222222222222,0.21621621621621623,atom fraction recompute
+LiPF62EMC,F,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62EMC,aF,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62VC,O,0.2727272727272727,0.2608695652173913,atom fraction recompute
+LiPF62VC,sO,0.2727272727272727,0.2608695652173913,atom fraction recompute
+LiPF62VC,sC,0.2727272727272727,0.2608695652173913,atom fraction recompute
+LiPF62VC,F,0.2272727272727272,0.2608695652173913,atom fraction recompute
+LiPF62VC,aF,0.2272727272727272,0.2608695652173913,atom fraction recompute
+LiPF62GBL,O,0.1333333333333333,0.12903225806451613,atom fraction recompute
+LiPF62GBL,sO,0.1333333333333333,0.12903225806451613,atom fraction recompute
+LiPF62GBL,sC,0.2666666666666666,0.25806451612903225,atom fraction recompute
+LiPF62GBL,F,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiPF62GBL,aF,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiPF62DMSO,O,0.071428571,0.07407407407407407,atom fraction recompute
+LiPF62DMSO,sO,0.071428571,0.07407407407407407,atom fraction recompute
+LiPF62DMSO,sC,0.1428571428571428,0.14814814814814814,atom fraction recompute
+LiPF62DMSO,F,0.1785714285714285,0.2222222222222222,atom fraction recompute
+LiPF62DMSO,aF,0.1785714285714285,0.2222222222222222,atom fraction recompute
+LiPF62SL,O,0.1111111111111111,0.10810810810810811,atom fraction recompute
+LiPF62SL,sO,0.1111111111111111,0.10810810810810811,atom fraction recompute
+LiPF62SL,sC,0.2222222222222222,0.21621621621621623,atom fraction recompute
+LiPF62SL,F,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62SL,aF,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62THF,O,0.0625,0.06060606060606061,atom fraction recompute
+LiPF62THF,sO,0.0625,0.06060606060606061,atom fraction recompute
+LiPF62THF,sC,0.25,0.24242424242424243,atom fraction recompute
+LiPF62THF,F,0.15625,0.18181818181818182,atom fraction recompute
+LiPF62THF,aF,0.15625,0.18181818181818182,atom fraction recompute
+LiPF62MTHF,O,0.052631579,0.05128205128205128,atom fraction recompute
+LiPF62MTHF,sO,0.052631579,0.05128205128205128,atom fraction recompute
+LiPF62MTHF,sC,0.2631578947368421,0.2564102564102564,atom fraction recompute
+LiPF62MTHF,F,0.131578947368421,0.15384615384615385,atom fraction recompute
+LiPF62MTHF,aF,0.131578947368421,0.15384615384615385,atom fraction recompute
+LiPF62EA,O,0.1176470588235294,0.11428571428571428,atom fraction recompute
+LiPF62EA,sO,0.1176470588235294,0.11428571428571428,atom fraction recompute
+LiPF62EA,sC,0.2352941176470588,0.22857142857142856,atom fraction recompute
+LiPF62EA,F,0.1470588235294117,0.17142857142857143,atom fraction recompute
+LiPF62EA,aF,0.1470588235294117,0.17142857142857143,atom fraction recompute
+LiPF62Diethoxyethane,O,0.08,0.0784313725490196,atom fraction recompute
+LiPF62Diethoxyethane,sO,0.08,0.0784313725490196,atom fraction recompute
+LiPF62Diethoxyethane,sC,0.24,0.23529411764705882,atom fraction recompute
+LiPF62Diethoxyethane,F,0.1,0.11764705882352941,atom fraction recompute
+LiPF62Diethoxyethane,aF,0.1,0.11764705882352941,atom fraction recompute
+LiPF62EFA,O,0.1176470588235294,0.11428571428571428,atom fraction recompute
+LiPF62EFA,sO,0.1176470588235294,0.11428571428571428,atom fraction recompute
+LiPF62EFA,sC,0.2352941176470588,0.22857142857142856,atom fraction recompute
+LiPF62EFA,F,0.2058823529411764,0.22857142857142856,atom fraction recompute
+LiPF62EFA,sF,0.0588235294117647,0.05714285714285714,atom fraction recompute
+LiPF62EFA,aF,0.1470588235294117,0.17142857142857143,atom fraction recompute
+LiPF62FEP,O,0.1,0.0975609756097561,atom fraction recompute
+LiPF62FEP,sO,0.1,0.0975609756097561,atom fraction recompute
+LiPF62FEP,sC,0.25,0.24390243902439024,atom fraction recompute
+LiPF62FEP,F,0.175,0.1951219512195122,atom fraction recompute
+LiPF62FEP,sF,0.05,0.04878048780487805,atom fraction recompute
+LiPF62FEP,aF,0.125,0.14634146341463414,atom fraction recompute
+LiPF62FEA,O,0.1176470588235294,0.11428571428571428,atom fraction recompute
+LiPF62FEA,sO,0.1176470588235294,0.11428571428571428,atom fraction recompute
+LiPF62FEA,sC,0.2352941176470588,0.22857142857142856,atom fraction recompute
+LiPF62FEA,F,0.2058823529411764,0.22857142857142856,atom fraction recompute
+LiPF62FEA,sF,0.0588235294117647,0.05714285714285714,atom fraction recompute
+LiPF62FEA,aF,0.1470588235294117,0.17142857142857143,atom fraction recompute
+LiPF62MA,O,0.1428571428571428,0.13793103448275862,atom fraction recompute
+LiPF62MA,sO,0.1428571428571428,0.13793103448275862,atom fraction recompute
+LiPF62MA,sC,0.2142857142857142,0.20689655172413793,atom fraction recompute
+LiPF62MA,F,0.1785714285714285,0.20689655172413793,atom fraction recompute
+LiPF62MA,aF,0.1785714285714285,0.20689655172413793,atom fraction recompute
+LiPF62DMF,O,0.066666667,0.06451612903225806,atom fraction recompute
+LiPF62DMF,sO,0.066666667,0.06451612903225806,atom fraction recompute
+LiPF62DMF,sC,0.2,0.1935483870967742,atom fraction recompute
+LiPF62DMF,F,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiPF62DMF,aF,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiPF62DMA,O,0.055555556,0.05405405405405406,atom fraction recompute
+LiPF62DMA,sO,0.055555556,0.05405405405405406,atom fraction recompute
+LiPF62DMA,sC,0.2222222222222222,0.21621621621621623,atom fraction recompute
+LiPF62DMA,F,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62DMA,aF,0.1388888888888889,0.16216216216216217,atom fraction recompute
+LiPF62FEME,O,0.090909091,0.08888888888888889,atom fraction recompute
+LiPF62FEME,sO,0.090909091,0.08888888888888889,atom fraction recompute
+LiPF62FEME,sC,0.2272727272727272,0.2222222222222222,atom fraction recompute
+LiPF62FEME,F,0.1590909090909091,0.17777777777777778,atom fraction recompute
+LiPF62FEME,sF,0.0454545454545454,0.044444444444444446,atom fraction recompute
+LiPF62FEME,aF,0.1136363636363636,0.13333333333333333,atom fraction recompute
+LiPF62DFEME,O,0.090909091,0.08888888888888889,atom fraction recompute
+LiPF62DFEME,sO,0.090909091,0.08888888888888889,atom fraction recompute
+LiPF62DFEME,sC,0.2272727272727272,0.2222222222222222,atom fraction recompute
+LiPF62DFEME,F,0.2045454545454545,0.2222222222222222,atom fraction recompute
+LiPF62DFEME,sF,0.090909091,0.08888888888888889,atom fraction recompute
+LiPF62DFEME,aF,0.1136363636363636,0.13333333333333333,atom fraction recompute
+LiPF62EFEC,O,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF62EFEC,sO,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF62EFEC,sC,0.238095238095238,0.23255813953488372,atom fraction recompute
+LiPF62EFEC,F,0.1666666666666666,0.18604651162790697,atom fraction recompute
+LiPF62EFEC,sF,0.0476190476190476,0.046511627906976744,atom fraction recompute
+LiPF62EFEC,aF,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF62EDFEC,O,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF62EDFEC,sO,0.1428571428571428,0.13953488372093023,atom fraction recompute
+LiPF62EDFEC,sC,0.238095238095238,0.23255813953488372,atom fraction recompute
+LiPF62EDFEC,F,0.2142857142857142,0.23255813953488372,atom fraction recompute
+LiPF62EDFEC,sF,0.095238095,0.09302325581395349,atom fraction recompute
+LiPF62EDFEC,aF,0.119047619047619,0.13953488372093023,atom fraction recompute
+LiPF62FGBL,O,0.1333333333333333,0.12903225806451613,atom fraction recompute
+LiPF62FGBL,sO,0.1333333333333333,0.12903225806451613,atom fraction recompute
+LiPF62FGBL,sC,0.2666666666666666,0.25806451612903225,atom fraction recompute
+LiPF62FGBL,F,0.2333333333333333,0.25806451612903225,atom fraction recompute
+LiPF62FGBL,sF,0.066666667,0.06451612903225806,atom fraction recompute
+LiPF62FGBL,aF,0.1666666666666666,0.1935483870967742,atom fraction recompute
+LiFSI5DMSO,O,0.140625,0.15254237288135594,atom fraction recompute
+LiFSI5DMSO,sO,0.078125,0.0847457627118644,atom fraction recompute
+LiFSI5DMSO,aO,0.0625,0.06779661016949153,atom fraction recompute
+LiFSI5DMSO,sC,0.15625,0.1694915254237288,atom fraction recompute
+LiFSI5DMSO,F,0.03125,0.03389830508474576,atom fraction recompute
+LiFSI5DMSO,aF,0.03125,0.03389830508474576,atom fraction recompute
+LiFSI5THF,O,,0.12162162162162163,atom fraction recompute
+LiFSI5THF,sO,,0.06756756756756757,atom fraction recompute
+LiFSI5THF,aO,,0.05405405405405406,atom fraction recompute
+LiFSI5THF,sC,,0.2702702702702703,atom fraction recompute
+LiFSI5THF,F,,0.02702702702702703,atom fraction recompute
+LiFSI5THF,sF,,0.0,atom fraction recompute
+LiFSI5THF,aF,,0.02702702702702703,atom fraction recompute
+LiPF65DME,O,0.1162790697674418,0.11494252873563218,atom fraction recompute
+LiPF65DME,sO,0.1162790697674418,0.11494252873563218,atom fraction recompute
+LiPF65DME,sC,0.2325581395348837,0.22988505747126436,atom fraction recompute
+LiPF65DME,F,0.058139535,0.06896551724137931,atom fraction recompute
+LiPF65DME,aF,0.058139535,0.06896551724137931,atom fraction recompute
+LiPF65EC,O,0.2678571428571428,0.2631578947368421,atom fraction recompute
+LiPF65EC,sO,0.2678571428571428,0.2631578947368421,atom fraction recompute
+LiPF65EC,sC,0.2678571428571428,0.2631578947368421,atom fraction recompute
+LiPF65EC,F,0.089285714,0.10526315789473684,atom fraction recompute
+LiPF65EC,aF,0.089285714,0.10526315789473684,atom fraction recompute
+LiPF65PC,O,0.2112676056338028,0.20833333333333334,atom fraction recompute
+LiPF65PC,sO,0.2112676056338028,0.20833333333333334,atom fraction recompute
+LiPF65PC,sC,0.2816901408450704,0.2777777777777778,atom fraction recompute
+LiPF65PC,F,0.070422535,0.08333333333333333,atom fraction recompute
+LiPF65PC,aF,0.070422535,0.08333333333333333,atom fraction recompute
+LiPF65DEC,O,0.15625,0.15463917525773196,atom fraction recompute
+LiPF65DEC,sO,0.15625,0.15463917525773196,atom fraction recompute
+LiPF65DEC,sC,0.2604166666666667,0.25773195876288657,atom fraction recompute
+LiPF65DEC,F,0.0520833333333333,0.061855670103092786,atom fraction recompute
+LiPF65DEC,aF,0.0520833333333333,0.061855670103092786,atom fraction recompute
+LiPF65DMC,O,0.2272727272727272,0.22388059701492538,atom fraction recompute
+LiPF65DMC,sO,0.2272727272727272,0.22388059701492538,atom fraction recompute
+LiPF65DMC,sC,0.2272727272727272,0.22388059701492538,atom fraction recompute
+LiPF65DMC,F,0.075757576,0.08955223880597014,atom fraction recompute
+LiPF65DMC,aF,0.075757576,0.08955223880597014,atom fraction recompute
+LiPF65FEC,O,0.2678571428571428,0.2631578947368421,atom fraction recompute
+LiPF65FEC,sO,0.2678571428571428,0.2631578947368421,atom fraction recompute
+LiPF65FEC,sC,0.2678571428571428,0.2631578947368421,atom fraction recompute
+LiPF65FEC,F,0.1785714285714285,0.19298245614035087,atom fraction recompute
+LiPF65FEC,sF,0.089285714,0.08771929824561403,atom fraction recompute
+LiPF65FEC,aF,0.089285714,0.10526315789473684,atom fraction recompute
+LiPF65BTFE,O,0.061728395,0.06097560975609756,atom fraction recompute
+LiPF65BTFE,sO,0.061728395,0.06097560975609756,atom fraction recompute
+LiPF65BTFE,sC,0.2469135802469135,0.24390243902439024,atom fraction recompute
+LiPF65BTFE,F,0.4320987654320987,0.43902439024390244,atom fraction recompute
+LiPF65BTFE,sF,0.3703703703703703,0.36585365853658536,atom fraction recompute
+LiPF65BTFE,aF,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65FEMC,O,0.1851851851851851,0.18292682926829268,atom fraction recompute
+LiPF65FEMC,sO,0.1851851851851851,0.18292682926829268,atom fraction recompute
+LiPF65FEMC,sC,0.2469135802469135,0.24390243902439024,atom fraction recompute
+LiPF65FEMC,F,0.2469135802469135,0.25609756097560976,atom fraction recompute
+LiPF65FEMC,sF,0.1851851851851851,0.18292682926829268,atom fraction recompute
+LiPF65FEMC,aF,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65TTE,O,0.0520833333333333,0.05154639175257732,atom fraction recompute
+LiPF65TTE,sO,0.0520833333333333,0.05154639175257732,atom fraction recompute
+LiPF65TTE,sC,0.2604166666666667,0.25773195876288657,atom fraction recompute
+LiPF65TTE,F,0.46875,0.4742268041237113,atom fraction recompute
+LiPF65TTE,sF,0.4166666666666667,0.41237113402061853,atom fraction recompute
+LiPF65TTE,aF,0.0520833333333333,0.061855670103092786,atom fraction recompute
+LiPF65DOL,O,0.1639344262295081,0.16129032258064516,atom fraction recompute
+LiPF65DOL,sO,0.1639344262295081,0.16129032258064516,atom fraction recompute
+LiPF65DOL,sC,0.2459016393442623,0.24193548387096775,atom fraction recompute
+LiPF65DOL,F,0.081967213,0.0967741935483871,atom fraction recompute
+LiPF65DOL,aF,0.081967213,0.0967741935483871,atom fraction recompute
+LiPF65Diethyl ether,O,0.061728395,0.06097560975609756,atom fraction recompute
+LiPF65Diethyl ether,sO,0.061728395,0.06097560975609756,atom fraction recompute
+LiPF65Diethyl ether,sC,0.2469135802469135,0.24390243902439024,atom fraction recompute
+LiPF65Diethyl ether,F,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65Diethyl ether,aF,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65EMC,O,0.1851851851851851,0.18292682926829268,atom fraction recompute
+LiPF65EMC,sO,0.1851851851851851,0.18292682926829268,atom fraction recompute
+LiPF65EMC,sC,0.2469135802469135,0.24390243902439024,atom fraction recompute
+LiPF65EMC,F,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65EMC,aF,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65VC,O,0.3260869565217391,0.3191489361702128,atom fraction recompute
+LiPF65VC,sO,0.3260869565217391,0.3191489361702128,atom fraction recompute
+LiPF65VC,sC,0.3260869565217391,0.3191489361702128,atom fraction recompute
+LiPF65VC,F,0.108695652173913,0.1276595744680851,atom fraction recompute
+LiPF65VC,aF,0.108695652173913,0.1276595744680851,atom fraction recompute
+LiPF65GBL,O,0.1515151515151515,0.14925373134328357,atom fraction recompute
+LiPF65GBL,sO,0.1515151515151515,0.14925373134328357,atom fraction recompute
+LiPF65GBL,sC,0.303030303030303,0.29850746268656714,atom fraction recompute
+LiPF65GBL,F,0.075757576,0.08955223880597014,atom fraction recompute
+LiPF65GBL,aF,0.075757576,0.08955223880597014,atom fraction recompute
+LiPF65DMSO,O,0.081967213,0.08771929824561403,atom fraction recompute
+LiPF65DMSO,sO,0.081967213,0.08771929824561403,atom fraction recompute
+LiPF65DMSO,sC,0.1639344262295081,0.17543859649122806,atom fraction recompute
+LiPF65DMSO,F,0.081967213,0.10526315789473684,atom fraction recompute
+LiPF65DMSO,aF,0.081967213,0.10526315789473684,atom fraction recompute
+LiPF65SL,O,0.1234567901234567,0.12195121951219512,atom fraction recompute
+LiPF65SL,sO,0.1234567901234567,0.12195121951219512,atom fraction recompute
+LiPF65SL,sC,0.2469135802469135,0.24390243902439024,atom fraction recompute
+LiPF65SL,F,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65SL,aF,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65THF,O,0.070422535,0.06944444444444445,atom fraction recompute
+LiPF65THF,sO,0.070422535,0.06944444444444445,atom fraction recompute
+LiPF65THF,sC,0.2816901408450704,0.2777777777777778,atom fraction recompute
+LiPF65THF,F,0.070422535,0.08333333333333333,atom fraction recompute
+LiPF65THF,aF,0.070422535,0.08333333333333333,atom fraction recompute
+LiPF65MTHF,O,0.058139535,0.05747126436781609,atom fraction recompute
+LiPF65MTHF,sO,0.058139535,0.05747126436781609,atom fraction recompute
+LiPF65MTHF,sC,0.2906976744186046,0.28735632183908044,atom fraction recompute
+LiPF65MTHF,F,0.058139535,0.06896551724137931,atom fraction recompute
+LiPF65MTHF,aF,0.058139535,0.06896551724137931,atom fraction recompute
+LiPF65EA,O,0.131578947368421,0.12987012987012986,atom fraction recompute
+LiPF65EA,sO,0.131578947368421,0.12987012987012986,atom fraction recompute
+LiPF65EA,sC,0.2631578947368421,0.2597402597402597,atom fraction recompute
+LiPF65EA,F,0.065789474,0.07792207792207792,atom fraction recompute
+LiPF65EA,aF,0.065789474,0.07792207792207792,atom fraction recompute
+LiPF65Diethoxyethane,O,0.086206897,0.08547008547008547,atom fraction recompute
+LiPF65Diethoxyethane,sO,0.086206897,0.08547008547008547,atom fraction recompute
+LiPF65Diethoxyethane,sC,0.2586206896551724,0.2564102564102564,atom fraction recompute
+LiPF65Diethoxyethane,F,0.043103448,0.05128205128205128,atom fraction recompute
+LiPF65Diethoxyethane,aF,0.043103448,0.05128205128205128,atom fraction recompute
+LiPF65EFA,O,0.131578947368421,0.12987012987012986,atom fraction recompute
+LiPF65EFA,sO,0.131578947368421,0.12987012987012986,atom fraction recompute
+LiPF65EFA,sC,0.2631578947368421,0.2597402597402597,atom fraction recompute
+LiPF65EFA,F,0.131578947368421,0.14285714285714285,atom fraction recompute
+LiPF65EFA,sF,0.065789474,0.06493506493506493,atom fraction recompute
+LiPF65EFA,aF,0.065789474,0.07792207792207792,atom fraction recompute
+LiPF65FEP,O,0.1098901098901098,0.10869565217391304,atom fraction recompute
+LiPF65FEP,sO,0.1098901098901098,0.10869565217391304,atom fraction recompute
+LiPF65FEP,sC,0.2747252747252747,0.2717391304347826,atom fraction recompute
+LiPF65FEP,F,0.1098901098901098,0.11956521739130435,atom fraction recompute
+LiPF65FEP,sF,0.0549450549450549,0.05434782608695652,atom fraction recompute
+LiPF65FEP,aF,0.0549450549450549,0.06521739130434782,atom fraction recompute
+LiPF65FEA,O,0.131578947368421,0.12987012987012986,atom fraction recompute
+LiPF65FEA,sO,0.131578947368421,0.12987012987012986,atom fraction recompute
+LiPF65FEA,sC,0.2631578947368421,0.2597402597402597,atom fraction recompute
+LiPF65FEA,F,0.131578947368421,0.14285714285714285,atom fraction recompute
+LiPF65FEA,sF,0.065789474,0.06493506493506493,atom fraction recompute
+LiPF65FEA,aF,0.065789474,0.07792207792207792,atom fraction recompute
+LiPF65MA,O,,0.16129032258064516,atom fraction recompute
+LiPF65MA,sO,,0.16129032258064516,atom fraction recompute
+LiPF65MA,aO,,0.0,atom fraction recompute
+LiPF65MA,sC,,0.24193548387096775,atom fraction recompute
+LiPF65MA,F,,0.0967741935483871,atom fraction recompute
+LiPF65MA,sF,,0.0,atom fraction recompute
+LiPF65MA,aF,,0.0967741935483871,atom fraction recompute
+LiPF65DMF,O,0.075757576,0.07462686567164178,atom fraction recompute
+LiPF65DMF,sO,0.075757576,0.07462686567164178,atom fraction recompute
+LiPF65DMF,sC,0.2272727272727272,0.22388059701492538,atom fraction recompute
+LiPF65DMF,F,0.075757576,0.08955223880597014,atom fraction recompute
+LiPF65DMF,aF,0.075757576,0.08955223880597014,atom fraction recompute
+LiPF65DMA,O,0.061728395,0.06097560975609756,atom fraction recompute
+LiPF65DMA,sO,0.061728395,0.06097560975609756,atom fraction recompute
+LiPF65DMA,sC,0.2469135802469135,0.24390243902439024,atom fraction recompute
+LiPF65DMA,F,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65DMA,aF,0.061728395,0.07317073170731707,atom fraction recompute
+LiPF65FEME,O,0.099009901,0.09803921568627451,atom fraction recompute
+LiPF65FEME,sO,0.099009901,0.09803921568627451,atom fraction recompute
+LiPF65FEME,sC,0.2475247524752475,0.24509803921568626,atom fraction recompute
+LiPF65FEME,F,0.099009901,0.10784313725490197,atom fraction recompute
+LiPF65FEME,sF,0.04950495,0.049019607843137254,atom fraction recompute
+LiPF65FEME,aF,0.04950495,0.058823529411764705,atom fraction recompute
+LiPF65DFEME,O,0.099009901,0.09803921568627451,atom fraction recompute
+LiPF65DFEME,sO,0.099009901,0.09803921568627451,atom fraction recompute
+LiPF65DFEME,sC,0.2475247524752475,0.24509803921568626,atom fraction recompute
+LiPF65DFEME,F,0.1485148514851485,0.1568627450980392,atom fraction recompute
+LiPF65DFEME,sF,0.099009901,0.09803921568627451,atom fraction recompute
+LiPF65DFEME,aF,0.04950495,0.058823529411764705,atom fraction recompute
+LiPF65EFEC,O,0.15625,0.15463917525773196,atom fraction recompute
+LiPF65EFEC,sO,0.15625,0.15463917525773196,atom fraction recompute
+LiPF65EFEC,sC,0.2604166666666667,0.25773195876288657,atom fraction recompute
+LiPF65EFEC,F,0.1041666666666666,0.1134020618556701,atom fraction recompute
+LiPF65EFEC,sF,0.0520833333333333,0.05154639175257732,atom fraction recompute
+LiPF65EFEC,aF,0.0520833333333333,0.061855670103092786,atom fraction recompute
+LiPF65EDFEC,O,0.15625,0.15463917525773196,atom fraction recompute
+LiPF65EDFEC,sO,0.15625,0.15463917525773196,atom fraction recompute
+LiPF65EDFEC,sC,0.2604166666666667,0.25773195876288657,atom fraction recompute
+LiPF65EDFEC,F,0.15625,0.16494845360824742,atom fraction recompute
+LiPF65EDFEC,sF,0.1041666666666666,0.10309278350515463,atom fraction recompute
+LiPF65EDFEC,aF,0.0520833333333333,0.061855670103092786,atom fraction recompute
+LiPF65FGBL,O,0.1515151515151515,0.14925373134328357,atom fraction recompute
+LiPF65FGBL,sO,0.1515151515151515,0.14925373134328357,atom fraction recompute
+LiPF65FGBL,sC,0.303030303030303,0.29850746268656714,atom fraction recompute
+LiPF65FGBL,F,0.1515151515151515,0.16417910447761194,atom fraction recompute
+LiPF65FGBL,sF,0.075757576,0.07462686567164178,atom fraction recompute
+LiPF65FGBL,aF,0.075757576,0.08955223880597014,atom fraction recompute
+LiTFSI5DMSO,O,0.1323529411764706,0.14285714285714285,atom fraction recompute
+LiTFSI5DMSO,sO,0.073529412,0.07936507936507936,atom fraction recompute
+LiTFSI5DMSO,aO,0.0588235294117647,0.06349206349206349,atom fraction recompute
+LiTFSI5DMSO,sC,0.1470588235294117,0.15873015873015872,atom fraction recompute
+LiTFSI5DMSO,F,0.088235294,0.09523809523809523,atom fraction recompute
+LiTFSI5DMSO,aF,0.088235294,0.09523809523809523,atom fraction recompute

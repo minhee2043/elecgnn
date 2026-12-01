@@ -62,7 +62,7 @@ def nernst_einstein_qc(o: pd.DataFrame, temp: float = 298.0) -> pd.DataFrame:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--base", type=Path, default=Path("data"))
-    ap.add_argument("--oedb", default="oedb-electrolytes-v2026-05-11_1.csv")
+    ap.add_argument("--oedb", default="oedb-electrolytes-v2026-11-03.csv")
     ap.add_argument("--qc-only", action="store_true", help="write oedb_qc.csv and stop")
     a = ap.parse_args()
 

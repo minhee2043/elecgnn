@@ -184,7 +184,7 @@ def _splits(args, table):
     if args.split == "external":
         is_test = np.char.startswith(table.row_id.astype(str), "lce_test_")
         return [Split("external", np.where(~is_test)[0], np.where(is_test)[0])], None
-    if args.split == "inhouse":
+    if args.split in ("original", "thesis", "inhouse"):  # "thesis": legacy name in older run.json files
         if args.task == "lce":
             return original_lce_split(len(table))
         return original_kfold(len(table)), None

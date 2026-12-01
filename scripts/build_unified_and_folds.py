@@ -139,17 +139,36 @@ def make_folds(th: pd.DataFrame) -> pd.DataFrame:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--base", type=Path, default=BASE)
+    ap.add_argument(
+        "--oedb",
+        default="oedb-electrolytes-v2026-11-03.csv",
+        help="OEDB molecular dynamics file in --base (the paper used the 2026-11-03 release)",
+    )
+    ap.add_argument(
+        "--rebuild-folds",
+        action="store_true",
+        help="regenerate folds_inhouse.csv even if it exists (drops columns added later)",
+    )
     a = ap.parse_args()
 
     th = load_inhouse(a.base / "solvent_db_1_clean.csv")
-    oe = load_oedb(a.base / "oedb-electrolytes-v2026-05-11_1.csv", a.base / "oedb_qc.csv")
+    oe = load_oedb(a.base / a.oedb, a.base / "oedb_qc.csv")
     uni = add_composition(pd.concat([th, oe], ignore_index=True))
     uni["solvent_class"] = uni["solvent_smiles"].map(solvent_class)
     uni["solvent_in_oedb"] = uni["solvent_smiles"].isin(set(oe["solvent_smiles"]))
     uni.to_csv(a.base / "unified_md.csv", index=False)
 
-    folds = make_folds(uni[uni["source"] == "inhouse"].reset_index(drop=True))
-    folds.to_csv(a.base / "folds_inhouse.csv", index=False)
+    fold_file = a.base / "folds_inhouse.csv"
+    if fold_file.exists() and not a.rebuild_folds:
+        # keep the existing folds (they may hold extra columns such as fold_carbonates)
+        folds = pd.read_csv(fold_file)
+        inhouse_ids = set(uni.loc[uni["source"] == "inhouse", "row_id"])
+        if set(folds["row_id"]) != inhouse_ids:
+            raise SystemExit("folds_inhouse.csv does not match the in-house rows; use --rebuild-folds")
+        print(f"kept existing {fold_file} ({len(folds.columns) - 1} columns)")
+    else:
+        folds = make_folds(uni[uni["source"] == "inhouse"].reset_index(drop=True))
+        folds.to_csv(fold_file, index=False)
 
     print(uni.groupby("source").agg(rows=("row_id", "size"), solvents=("solvent_smiles", "nunique"),
                                     qc_flagged=("qc_flag", "sum")).to_string())  # fmt: skip

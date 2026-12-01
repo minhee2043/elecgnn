@@ -108,6 +108,11 @@ Main `train` options:
 | `chemprop_baseline.py` | Chemprop (D-MPNN) baseline on the shared folds, in the elecgnn run format |
 | `external_ce_bootstrap.py` | Bootstrap confidence intervals for the external CE comparison |
 | `md_conductivity_uncertainty.py` | Block-averaged Einstein conductivity and its statistical error from a GROMACS trajectory |
+| `screening_uncertainty.py` | Spread over seeds and bootstrap over held-out classes for the screening enrichment |
+| `compare_oedb_versions.py` | Compare the OEDB release used in the paper with a later release, matched by composition |
+| `check_release.sh` | Check the public release in a fresh clone: files, environment, tests, a short run and a paired comparison |
+| `prepare_oedb_rerun.sh` | Rebuild every OEDB-derived input from a new OEDB release and write the rerun job list |
+| `rerun_oedb_dependent.py` | Find every OEDB-dependent run and rebuild its exact command from run.json |
 
 ## Reproducing the article
 
