@@ -1,10 +1,29 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the article below."
+message: "If you use this software or the benchmark, please cite the article below and the archived version of the code."
 title: "elecgnn: graph neural networks and descriptor baselines for liquid-electrolyte property prediction"
 authors:
   - family-names: "Park"
     given-names: "Minhee"
+    affiliation: "Seoul National University"
+  - family-names: "Jung"
+    given-names: "Eunyeong"
+    affiliation: "Seoul National University"
+  - family-names: "Lee"
+    given-names: "Won Bo"
+    affiliation: "Seoul National University"
 version: 0.1.0
+date-released: 2026-12-01
+doi: 10.5281/zenodo.24714781
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24714781
+    description: "All versions of the code (resolves to the latest version)"
+  - type: doi
+    value: 10.5281/zenodo.24714782
+    description: "Version 0.1.0 of the code, used in the article"
+  - type: doi
+    value: 10.5281/zenodo.24714469
+    description: "Data and results of the article"
 license: MIT
 repository-code: "https://github.com/minhee2043/elecgnn"
 preferred-citation:
@@ -13,6 +32,10 @@ preferred-citation:
   authors:
     - family-names: "Park"
       given-names: "Minhee"
+    - family-names: "Jung"
+      given-names: "Eunyeong"
+    - family-names: "Lee"
+      given-names: "Won Bo"
   journal: "Digital Discovery"
   year: 2026
   status: submitted
