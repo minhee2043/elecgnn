@@ -25,3 +25,5 @@ data/*
 .vscode/
 .idea/
 .DS_Store
+!data/unified_md.csv
+!data/LCE_test13.csv
