@@ -27,3 +27,5 @@ data/*
 .DS_Store
 !data/unified_md.csv
 !data/LCE_test13.csv
+!data/unified_md.csv
+!data/LCE_test13.csv
