@@ -10,6 +10,8 @@ set -euo pipefail
 
 REPO=https://github.com/minhee2043/elecgnn
 RESULTS=""; ENV_PATH=""; WORK=${TMPDIR:-/tmp}/elecgnn_release_check
+# the fresh environment lives OUTSIDE the clone, so that linting the clone does not lint the environment
+FRESH_ENV=${TMPDIR:-/tmp}/elecgnn_release_env
 while [[ $# -gt 0 ]]; do
   case $1 in
     --results) RESULTS=$(readlink -f "$2"); shift 2 ;;
@@ -39,7 +41,7 @@ PY
 
 echo "== 3. environment"
 if [[ -z $ENV_PATH ]]; then
-  ENV_PATH=$WORK/.env
+  ENV_PATH=$FRESH_ENV; rm -rf "$ENV_PATH"
   conda env create -q -p "$ENV_PATH" -f environment.yml && ok "environment created from environment.yml" || fail "conda env create"
 else
   conda run -p "$ENV_PATH" pip install -q -e ".[dev,figures,baselines]" && ok "package installed into $ENV_PATH"
@@ -47,7 +49,7 @@ fi
 RUN="conda run --no-capture-output -p $ENV_PATH"
 
 echo "== 4. lint and tests"
-$RUN ruff check . >/dev/null && ok "ruff check" || fail "ruff check"
+$RUN ruff check . > "$WORK/ruff.log" 2>&1 && ok "ruff check" || { fail "ruff check"; tail -n 15 "$WORK/ruff.log"; }
 $RUN pytest -q 2>&1 | tail -1 | grep -q "passed" && ok "pytest: $($RUN pytest -q 2>&1 | tail -1)" || fail "pytest"
 
 echo "== 5. one short training run on the shared folds (SI Section 10 command, 2 seeds, 50 epochs)"
